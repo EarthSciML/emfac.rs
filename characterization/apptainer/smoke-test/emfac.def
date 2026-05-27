@@ -1,0 +1,55 @@
+Bootstrap: docker
+From: python:3.12-slim-bookworm
+
+# Phase 0.1 import smoke test for the EMFAC2025 v2.1.0 .pyc bundle on Linux.
+# See README.md for the build invocation. Substitute the {{BUNDLE_ROOT}}
+# placeholder (or use the `make` target in Makefile) before building.
+
+%files
+    {{BUNDLE_ROOT}}/_internal/emfac                                       /opt/emfac/data/emfac
+    {{BUNDLE_ROOT}}/EMFAC.exe_extracted/PYZ-00.pyz_extracted/emfac        /opt/emfac/bundle/emfac
+    {{BUNDLE_ROOT}}/EMFAC.exe_extracted/__main__.pyc                      /opt/emfac/__main__.pyc
+    sitecustomize.py                                                      /opt/emfac/stubs/sitecustomize.py
+    winreg.py                                                             /opt/emfac/stubs/winreg.py
+    import_smoke.py                                                       /opt/import_smoke.py
+
+%post
+    apt-get update
+    apt-get install -y --no-install-recommends build-essential libmariadb-dev pkg-config \
+        tk libtk8.6 libtcl8.6
+    # Install Linux equivalents of the bundle's bundled-native deps at the
+    # recovered versions (see analysis/FINDINGS.md §3).
+    # IMPORTANT: pip must complete BEFORE the winreg stub lands on sys.path;
+    # otherwise pip's setuptools-download subprocess crashes on the stub.
+    pip install --no-cache-dir \
+        'numpy==2.2.2' \
+        'pandas==2.2.3' \
+        'mysqlclient==2.2.6' \
+        'SQLAlchemy==2.0.37' \
+        'tomlkit==0.13.2' \
+        'autologging==1.3.2' \
+        'sh==2.2.1' \
+        'joblib==1.4.2' \
+        'openpyxl==3.1.5' \
+        'Pillow==11.1.0' \
+        'pytz==2024.1' \
+        'python-dateutil==2.9.0.post0' \
+        'packaging==24.2' \
+        'psutil==6.1.1' \
+        'tornado==6.4.2' \
+        'xlsxwriter==3.2.0' \
+        'xlrd3==1.1.0' \
+        'click==8.1.8' \
+        'rich==13.9.4' \
+        'IPython==8.31.0'
+    # NOW (after pip completes) install the bundle + stubs into site-packages.
+    cp -r /opt/emfac/bundle/emfac /usr/local/lib/python3.12/site-packages/emfac
+    cp /opt/emfac/stubs/sitecustomize.py /usr/local/lib/python3.12/site-packages/sitecustomize.py
+    cp /opt/emfac/stubs/winreg.py /usr/local/lib/python3.12/site-packages/winreg.py
+
+%environment
+    export PYTHONHASHSEED=0
+    export PYTHONDONTWRITEBYTECODE=1
+
+%runscript
+    exec python /opt/import_smoke.py
