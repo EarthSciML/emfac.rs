@@ -1,0 +1,25 @@
+[EMFAC]
+activity_list = "All"
+area_agg_level = "Sub-Area"
+area_list = ["South Coast"]
+area_type = "Air Basin"
+cal_year_list = [2025]
+fuel_agg_level = "By Fuel"
+model_year_agg_level = "Aggregated"
+model_year_list = "All"
+option_list = ["Output by Process"]
+pollutant_list = "All"
+report_types = ["CSV"]
+run_mode = "Emissions"
+run_mpo = false
+run_type = "Default"
+save_output_data = true
+season_month = "Season"
+season_month_value = "Annual"
+speed_agg_level = "Aggregated"
+speed_list = "All"
+split_output_file = false
+time_agg_level = "Day"
+vehclass_agg_level = "By Class"
+vehclass_list = "All"
+vehclass_type = "EMFAC202Y Vehicle Class"
