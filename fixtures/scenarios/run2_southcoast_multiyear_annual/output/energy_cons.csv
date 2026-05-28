@@ -1,0 +1,2727 @@
+calendar_year,sub_area,vehicle_class,fuel,energy_cons,h2_cons
+2025,Los Angeles (SC),LDA,BEV,3450403.872046873,0.0
+2025,Los Angeles (SC),LDA,Dsl,0.0,0.0
+2025,Los Angeles (SC),LDA,Gas,0.0,0.0
+2025,Los Angeles (SC),LDA,Phe,1012866.4776161262,0.0
+2025,Los Angeles (SC),LDT1,BEV,220698.94019629678,0.0
+2025,Los Angeles (SC),LDT1,Dsl,0.0,0.0
+2025,Los Angeles (SC),LDT1,Gas,0.0,0.0
+2025,Los Angeles (SC),LDT1,Phe,72350.12109402295,0.0
+2025,Los Angeles (SC),LDT2,BEV,103284.84002700567,0.0
+2025,Los Angeles (SC),LDT2,Dsl,0.0,0.0
+2025,Los Angeles (SC),LDT2,Gas,0.0,0.0
+2025,Los Angeles (SC),LDT2,Phe,910087.4177130908,0.0
+2025,Los Angeles (SC),LHD1 Other,Dsl,0.0,0.0
+2025,Los Angeles (SC),LHD1 Other,Gas,0.0,0.0
+2025,Los Angeles (SC),LHD1 Public,BEV,17113.000868928833,0.0
+2025,Los Angeles (SC),LHD1 Public,Dsl,0.0,0.0
+2025,Los Angeles (SC),LHD1 Public,Gas,0.0,0.0
+2025,Los Angeles (SC),LHD2 Other,Dsl,0.0,0.0
+2025,Los Angeles (SC),LHD2 Other,Gas,0.0,0.0
+2025,Los Angeles (SC),LHD2 Public,BEV,19362.891337457433,0.0
+2025,Los Angeles (SC),LHD2 Public,Dsl,0.0,0.0
+2025,Los Angeles (SC),LHD2 Public,Gas,0.0,0.0
+2025,Los Angeles (SC),MCY,Gas,0.0,0.0
+2025,Los Angeles (SC),MDV,BEV,480505.1388831707,0.0
+2025,Los Angeles (SC),MDV,Dsl,0.0,0.0
+2025,Los Angeles (SC),MDV,Gas,0.0,0.0
+2025,Los Angeles (SC),MDV,Phe,268772.822015218,0.0
+2025,Los Angeles (SC),MH,Dsl,0.0,0.0
+2025,Los Angeles (SC),MH,Gas,0.0,0.0
+2025,Los Angeles (SC),Motor Coach,Dsl,0.0,0.0
+2025,Los Angeles (SC),OBUS,BEV,13352.72414528758,0.0
+2025,Los Angeles (SC),OBUS,Dsl,0.0,0.0
+2025,Los Angeles (SC),OBUS,Gas,0.0,0.0
+2025,Los Angeles (SC),OBUS,NG,0.0,0.0
+2025,Los Angeles (SC),PTO,Dsl,0.0,0.0
+2025,Los Angeles (SC),SBUS,BEV,2301.1048561182524,0.0
+2025,Los Angeles (SC),SBUS,Dsl,0.0,0.0
+2025,Los Angeles (SC),SBUS,Gas,0.0,0.0
+2025,Los Angeles (SC),SBUS,NG,0.0,0.0
+2025,Los Angeles (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 5,BEV,188.40294310314886,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 6,BEV,2891.9948393004,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 7,BEV,8751.45866994705,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 6,BEV,811.8293969992466,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 7,BEV,2616.69607560738,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Tractor Class 7,BEV,2780.511190451108,0.0
+2025,Los Angeles (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Instate Tractor Class 7,FCEV,0.0,6.854004227404898
+2025,Los Angeles (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2025,Los Angeles (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 4,BEV,1209.6192084421577,0.0
+2025,Los Angeles (SC),T6 Public Class 4,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 4,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 5,BEV,484.9212258021099,0.0
+2025,Los Angeles (SC),T6 Public Class 5,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 5,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 6,BEV,501.2669020158392,0.0
+2025,Los Angeles (SC),T6 Public Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 6,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 7,BEV,1797.03012553201,0.0
+2025,Los Angeles (SC),T6 Public Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Public Class 7,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Utility Class 5,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Utility Class 6,NG,0.0,0.0
+2025,Los Angeles (SC),T6 Utility Class 7,BEV,462.222806588057,0.0
+2025,Los Angeles (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2025,Los Angeles (SC),T6 Utility Class 7,NG,0.0,0.0
+2025,Los Angeles (SC),T6TS,BEV,12793.674703450793,0.0
+2025,Los Angeles (SC),T6TS,Gas,0.0,0.0
+2025,Los Angeles (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 POAK Class 8,BEV,12390.565718587564,0.0
+2025,Los Angeles (SC),T7 POAK Class 8,FCEV,0.0,30.950802225528843
+2025,Los Angeles (SC),T7 POLA Class 8,BEV,19500.644971443762,0.0
+2025,Los Angeles (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 POLA Class 8,FCEV,0.0,61.75974969876948
+2025,Los Angeles (SC),T7 POLA Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 Public Class 8,BEV,14182.859032299839,0.0
+2025,Los Angeles (SC),T7 Public Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 Public Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 Single Other Class 8,BEV,1600.242549886203,0.0
+2025,Los Angeles (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 Single Other Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 SWCV Class 8,BEV,207.077489242303,0.0
+2025,Los Angeles (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 SWCV Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 Tractor Class 8,BEV,17465.954804621022,0.0
+2025,Los Angeles (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7 Tractor Class 8,NG,0.0,0.0
+2025,Los Angeles (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2025,Los Angeles (SC),T7IS,BEV,8.813052023214784,0.0
+2025,Los Angeles (SC),T7IS,Gas,0.0,0.0
+2025,Los Angeles (SC),UBUS,BEV,39248.477731411745,0.0
+2025,Los Angeles (SC),UBUS,Dsl,0.0,0.0
+2025,Los Angeles (SC),UBUS,Gas,0.0,0.0
+2025,Los Angeles (SC),UBUS,NG,0.0,0.0
+2030,Los Angeles (SC),LDA,BEV,4398006.239088677,0.0
+2030,Los Angeles (SC),LDA,Dsl,0.0,0.0
+2030,Los Angeles (SC),LDA,FCEV,0.0,1036.6632909137977
+2030,Los Angeles (SC),LDA,Gas,0.0,0.0
+2030,Los Angeles (SC),LDA,Phe,2527389.6223302283,0.0
+2030,Los Angeles (SC),LDT1,BEV,415721.9218065615,0.0
+2030,Los Angeles (SC),LDT1,Dsl,0.0,0.0
+2030,Los Angeles (SC),LDT1,FCEV,0.0,63.06193301448648
+2030,Los Angeles (SC),LDT1,Gas,0.0,0.0
+2030,Los Angeles (SC),LDT1,Phe,209732.77802261923,0.0
+2030,Los Angeles (SC),LDT2,BEV,401669.2479246453,0.0
+2030,Los Angeles (SC),LDT2,Dsl,0.0,0.0
+2030,Los Angeles (SC),LDT2,FCEV,0.0,189.11089061474135
+2030,Los Angeles (SC),LDT2,Gas,0.0,0.0
+2030,Los Angeles (SC),LDT2,Phe,2036053.7580533659,0.0
+2030,Los Angeles (SC),LHD1 Other,Dsl,0.0,0.0
+2030,Los Angeles (SC),LHD1 Other,Gas,0.0,0.0
+2030,Los Angeles (SC),LHD1 Public,BEV,86437.46043810871,0.0
+2030,Los Angeles (SC),LHD1 Public,Dsl,0.0,0.0
+2030,Los Angeles (SC),LHD1 Public,FCEV,0.0,486.38182398824364
+2030,Los Angeles (SC),LHD1 Public,Gas,0.0,0.0
+2030,Los Angeles (SC),LHD2 Other,Dsl,0.0,0.0
+2030,Los Angeles (SC),LHD2 Other,Gas,0.0,0.0
+2030,Los Angeles (SC),LHD2 Public,BEV,94902.96253232447,0.0
+2030,Los Angeles (SC),LHD2 Public,Dsl,0.0,0.0
+2030,Los Angeles (SC),LHD2 Public,FCEV,0.0,541.4467886193543
+2030,Los Angeles (SC),LHD2 Public,Gas,0.0,0.0
+2030,Los Angeles (SC),MCY,Gas,0.0,0.0
+2030,Los Angeles (SC),MDV,BEV,1707373.5826049617,0.0
+2030,Los Angeles (SC),MDV,Dsl,0.0,0.0
+2030,Los Angeles (SC),MDV,FCEV,0.0,2130.3500877613014
+2030,Los Angeles (SC),MDV,Gas,0.0,0.0
+2030,Los Angeles (SC),MDV,Phe,550880.2627232713,0.0
+2030,Los Angeles (SC),MH,Dsl,0.0,0.0
+2030,Los Angeles (SC),MH,Gas,0.0,0.0
+2030,Los Angeles (SC),Motor Coach,Dsl,0.0,0.0
+2030,Los Angeles (SC),OBUS,BEV,34248.35638364002,0.0
+2030,Los Angeles (SC),OBUS,Dsl,0.0,0.0
+2030,Los Angeles (SC),OBUS,FCEV,0.0,151.3452513608586
+2030,Los Angeles (SC),OBUS,Gas,0.0,0.0
+2030,Los Angeles (SC),OBUS,NG,0.0,0.0
+2030,Los Angeles (SC),PTO,Dsl,0.0,0.0
+2030,Los Angeles (SC),SBUS,BEV,8027.249391809464,0.0
+2030,Los Angeles (SC),SBUS,Dsl,0.0,0.0
+2030,Los Angeles (SC),SBUS,FCEV,0.0,39.78446136565682
+2030,Los Angeles (SC),SBUS,Gas,0.0,0.0
+2030,Los Angeles (SC),SBUS,NG,0.0,0.0
+2030,Los Angeles (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 5,BEV,127.78825673120603,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 6,BEV,3156.86519764463,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 6,FCEV,0.0,5.826584809021916
+2030,Los Angeles (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 7,BEV,20050.770725402297,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Delivery Class 7,FCEV,0.0,66.14209643195325
+2030,Los Angeles (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 6,BEV,794.6005952891368,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 7,BEV,4282.839105997968,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Other Class 7,FCEV,0.0,10.980824814999055
+2030,Los Angeles (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Tractor Class 7,BEV,3661.308262465306,0.0
+2030,Los Angeles (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Instate Tractor Class 7,FCEV,0.0,44.12794055134957
+2030,Los Angeles (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2030,Los Angeles (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 4,BEV,5957.312957416728,0.0
+2030,Los Angeles (SC),T6 Public Class 4,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 4,FCEV,0.0,31.496798325594856
+2030,Los Angeles (SC),T6 Public Class 4,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 5,BEV,3146.1535617848554,0.0
+2030,Los Angeles (SC),T6 Public Class 5,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 5,FCEV,0.0,17.34622426415918
+2030,Los Angeles (SC),T6 Public Class 5,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 6,BEV,2335.5831357033344,0.0
+2030,Los Angeles (SC),T6 Public Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 6,FCEV,0.0,12.481498108403319
+2030,Los Angeles (SC),T6 Public Class 6,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 7,BEV,7719.924567321739,0.0
+2030,Los Angeles (SC),T6 Public Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Public Class 7,FCEV,0.0,44.703585556299
+2030,Los Angeles (SC),T6 Public Class 7,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Utility Class 5,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Utility Class 6,NG,0.0,0.0
+2030,Los Angeles (SC),T6 Utility Class 7,BEV,887.0616549537214,0.0
+2030,Los Angeles (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2030,Los Angeles (SC),T6 Utility Class 7,FCEV,0.0,2.313678061455078
+2030,Los Angeles (SC),T6 Utility Class 7,NG,0.0,0.0
+2030,Los Angeles (SC),T6TS,BEV,105533.93632348841,0.0
+2030,Los Angeles (SC),T6TS,FCEV,0.0,673.7142564004172
+2030,Los Angeles (SC),T6TS,Gas,0.0,0.0
+2030,Los Angeles (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 POAK Class 8,BEV,41541.2608715096,0.0
+2030,Los Angeles (SC),T7 POAK Class 8,FCEV,0.0,393.4800557982755
+2030,Los Angeles (SC),T7 POLA Class 8,BEV,40369.67252599829,0.0
+2030,Los Angeles (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 POLA Class 8,FCEV,0.0,523.8873237123
+2030,Los Angeles (SC),T7 POLA Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 Public Class 8,BEV,70735.93637913011,0.0
+2030,Los Angeles (SC),T7 Public Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 Public Class 8,FCEV,0.0,408.3577455773116
+2030,Los Angeles (SC),T7 Public Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 Single Other Class 8,BEV,3122.388528577579,0.0
+2030,Los Angeles (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 Single Other Class 8,FCEV,0.0,9.293988173729616
+2030,Los Angeles (SC),T7 Single Other Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 SWCV Class 8,BEV,966.4585227835245,0.0
+2030,Los Angeles (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 SWCV Class 8,FCEV,0.0,5.604013352196424
+2030,Los Angeles (SC),T7 SWCV Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 Tractor Class 8,BEV,14264.295801244089,0.0
+2030,Los Angeles (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7 Tractor Class 8,FCEV,0.0,107.37146815125818
+2030,Los Angeles (SC),T7 Tractor Class 8,NG,0.0,0.0
+2030,Los Angeles (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2030,Los Angeles (SC),T7IS,BEV,67.41116745066712,0.0
+2030,Los Angeles (SC),T7IS,FCEV,0.0,0.4240145252506704
+2030,Los Angeles (SC),T7IS,Gas,0.0,0.0
+2030,Los Angeles (SC),UBUS,BEV,272981.17578968947,0.0
+2030,Los Angeles (SC),UBUS,Dsl,0.0,0.0
+2030,Los Angeles (SC),UBUS,FCEV,0.0,1784.3377324988119
+2030,Los Angeles (SC),UBUS,Gas,0.0,0.0
+2030,Los Angeles (SC),UBUS,NG,0.0,0.0
+2025,Orange (SC),LDA,BEV,1430037.2209309493,0.0
+2025,Orange (SC),LDA,Dsl,0.0,0.0
+2025,Orange (SC),LDA,Gas,0.0,0.0
+2025,Orange (SC),LDA,Phe,369467.58787753765,0.0
+2025,Orange (SC),LDT1,BEV,85634.96487132358,0.0
+2025,Orange (SC),LDT1,Dsl,0.0,0.0
+2025,Orange (SC),LDT1,Gas,0.0,0.0
+2025,Orange (SC),LDT1,Phe,28147.195785673885,0.0
+2025,Orange (SC),LDT2,BEV,40687.11491207041,0.0
+2025,Orange (SC),LDT2,Dsl,0.0,0.0
+2025,Orange (SC),LDT2,Gas,0.0,0.0
+2025,Orange (SC),LDT2,Phe,348192.93387798814,0.0
+2025,Orange (SC),LHD1 Other,Dsl,0.0,0.0
+2025,Orange (SC),LHD1 Other,Gas,0.0,0.0
+2025,Orange (SC),LHD1 Public,BEV,3445.2154485265455,0.0
+2025,Orange (SC),LHD1 Public,Dsl,0.0,0.0
+2025,Orange (SC),LHD1 Public,Gas,0.0,0.0
+2025,Orange (SC),LHD2 Other,Dsl,0.0,0.0
+2025,Orange (SC),LHD2 Other,Gas,0.0,0.0
+2025,Orange (SC),LHD2 Public,BEV,2684.649929038823,0.0
+2025,Orange (SC),LHD2 Public,Dsl,0.0,0.0
+2025,Orange (SC),LHD2 Public,Gas,0.0,0.0
+2025,Orange (SC),MCY,Gas,0.0,0.0
+2025,Orange (SC),MDV,BEV,193575.70637846948,0.0
+2025,Orange (SC),MDV,Dsl,0.0,0.0
+2025,Orange (SC),MDV,Gas,0.0,0.0
+2025,Orange (SC),MDV,Phe,103623.45896688887,0.0
+2025,Orange (SC),MH,Dsl,0.0,0.0
+2025,Orange (SC),MH,Gas,0.0,0.0
+2025,Orange (SC),Motor Coach,Dsl,0.0,0.0
+2025,Orange (SC),OBUS,BEV,3816.4581635702143,0.0
+2025,Orange (SC),OBUS,Dsl,0.0,0.0
+2025,Orange (SC),OBUS,Gas,0.0,0.0
+2025,Orange (SC),OBUS,NG,0.0,0.0
+2025,Orange (SC),PTO,Dsl,0.0,0.0
+2025,Orange (SC),SBUS,BEV,1102.2547330655289,0.0
+2025,Orange (SC),SBUS,Dsl,0.0,0.0
+2025,Orange (SC),SBUS,Gas,0.0,0.0
+2025,Orange (SC),SBUS,NG,0.0,0.0
+2025,Orange (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2025,Orange (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2025,Orange (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 5,BEV,136.13259732789166,0.0
+2025,Orange (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 7,BEV,5705.844571774304,0.0
+2025,Orange (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 7,BEV,398.38490579796104,0.0
+2025,Orange (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2025,Orange (SC),T6 Instate Tractor Class 7,BEV,761.7763993711369,0.0
+2025,Orange (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 Instate Tractor Class 7,FCEV,0.0,3.8424203318670216
+2025,Orange (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2025,Orange (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2025,Orange (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2025,Orange (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 Public Class 4,BEV,875.7675144529093,0.0
+2025,Orange (SC),T6 Public Class 4,Dsl,0.0,0.0
+2025,Orange (SC),T6 Public Class 4,NG,0.0,0.0
+2025,Orange (SC),T6 Public Class 5,BEV,142.45158895114878,0.0
+2025,Orange (SC),T6 Public Class 5,Dsl,0.0,0.0
+2025,Orange (SC),T6 Public Class 5,NG,0.0,0.0
+2025,Orange (SC),T6 Public Class 6,BEV,135.32571887476772,0.0
+2025,Orange (SC),T6 Public Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 Public Class 6,NG,0.0,0.0
+2025,Orange (SC),T6 Public Class 7,BEV,465.34596964439754,0.0
+2025,Orange (SC),T6 Public Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 Public Class 7,NG,0.0,0.0
+2025,Orange (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2025,Orange (SC),T6 Utility Class 5,NG,0.0,0.0
+2025,Orange (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2025,Orange (SC),T6 Utility Class 6,NG,0.0,0.0
+2025,Orange (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2025,Orange (SC),T6 Utility Class 7,NG,0.0,0.0
+2025,Orange (SC),T6TS,BEV,3649.7468092077393,0.0
+2025,Orange (SC),T6TS,Gas,0.0,0.0
+2025,Orange (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 POLA Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 Public Class 8,BEV,2465.3570584431454,0.0
+2025,Orange (SC),T7 Public Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 Public Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 Single Other Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 SWCV Class 8,BEV,30.938236722427813,0.0
+2025,Orange (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 SWCV Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 Tractor Class 8,BEV,5302.175461175886,0.0
+2025,Orange (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7 Tractor Class 8,FCEV,0.0,8.651194381385924
+2025,Orange (SC),T7 Tractor Class 8,NG,0.0,0.0
+2025,Orange (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2025,Orange (SC),T7IS,BEV,2.540231278920281,0.0
+2025,Orange (SC),T7IS,Gas,0.0,0.0
+2025,Orange (SC),UBUS,BEV,24995.649965731736,0.0
+2025,Orange (SC),UBUS,Gas,0.0,0.0
+2025,Orange (SC),UBUS,NG,0.0,0.0
+2030,Orange (SC),LDA,BEV,1803525.9151073142,0.0
+2030,Orange (SC),LDA,Dsl,0.0,0.0
+2030,Orange (SC),LDA,FCEV,0.0,413.8288216555565
+2030,Orange (SC),LDA,Gas,0.0,0.0
+2030,Orange (SC),LDA,Phe,994357.4969670321,0.0
+2030,Orange (SC),LDT1,BEV,166091.02460129812,0.0
+2030,Orange (SC),LDT1,Dsl,0.0,0.0
+2030,Orange (SC),LDT1,FCEV,0.0,25.378847401514562
+2030,Orange (SC),LDT1,Gas,0.0,0.0
+2030,Orange (SC),LDT1,Phe,83893.76931553258,0.0
+2030,Orange (SC),LDT2,BEV,160782.06060222874,0.0
+2030,Orange (SC),LDT2,Dsl,0.0,0.0
+2030,Orange (SC),LDT2,FCEV,0.0,76.12887013830213
+2030,Orange (SC),LDT2,Gas,0.0,0.0
+2030,Orange (SC),LDT2,Phe,808764.6737050833,0.0
+2030,Orange (SC),LHD1 Other,Dsl,0.0,0.0
+2030,Orange (SC),LHD1 Other,Gas,0.0,0.0
+2030,Orange (SC),LHD1 Public,BEV,18170.058669949998,0.0
+2030,Orange (SC),LHD1 Public,Dsl,0.0,0.0
+2030,Orange (SC),LHD1 Public,FCEV,0.0,101.5716511632692
+2030,Orange (SC),LHD1 Public,Gas,0.0,0.0
+2030,Orange (SC),LHD2 Other,Dsl,0.0,0.0
+2030,Orange (SC),LHD2 Other,Gas,0.0,0.0
+2030,Orange (SC),LHD2 Public,BEV,13751.187627487376,0.0
+2030,Orange (SC),LHD2 Public,Dsl,0.0,0.0
+2030,Orange (SC),LHD2 Public,FCEV,0.0,77.908803103418
+2030,Orange (SC),LHD2 Public,Gas,0.0,0.0
+2030,Orange (SC),MCY,Gas,0.0,0.0
+2030,Orange (SC),MDV,BEV,685864.0357940849,0.0
+2030,Orange (SC),MDV,Dsl,0.0,0.0
+2030,Orange (SC),MDV,FCEV,0.0,857.6144659335945
+2030,Orange (SC),MDV,Gas,0.0,0.0
+2030,Orange (SC),MDV,Phe,219101.60257156624,0.0
+2030,Orange (SC),MH,Dsl,0.0,0.0
+2030,Orange (SC),MH,Gas,0.0,0.0
+2030,Orange (SC),Motor Coach,Dsl,0.0,0.0
+2030,Orange (SC),OBUS,BEV,5701.223802911264,0.0
+2030,Orange (SC),OBUS,Dsl,0.0,0.0
+2030,Orange (SC),OBUS,FCEV,0.0,19.94988530289697
+2030,Orange (SC),OBUS,Gas,0.0,0.0
+2030,Orange (SC),OBUS,NG,0.0,0.0
+2030,Orange (SC),PTO,Dsl,0.0,0.0
+2030,Orange (SC),SBUS,BEV,2854.8476694790147,0.0
+2030,Orange (SC),SBUS,Dsl,0.0,0.0
+2030,Orange (SC),SBUS,FCEV,0.0,12.435669681042082
+2030,Orange (SC),SBUS,Gas,0.0,0.0
+2030,Orange (SC),SBUS,NG,0.0,0.0
+2030,Orange (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2030,Orange (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2030,Orange (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 5,BEV,90.08796252105265,0.0
+2030,Orange (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 7,BEV,4037.6618190448244,0.0
+2030,Orange (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Delivery Class 7,FCEV,0.0,4.862121588975941
+2030,Orange (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 7,BEV,297.33308813077656,0.0
+2030,Orange (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2030,Orange (SC),T6 Instate Tractor Class 7,BEV,1631.8606692887856,0.0
+2030,Orange (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 Instate Tractor Class 7,FCEV,0.0,24.398557017431017
+2030,Orange (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2030,Orange (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2030,Orange (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2030,Orange (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 Public Class 4,BEV,1051.2124856272114,0.0
+2030,Orange (SC),T6 Public Class 4,Dsl,0.0,0.0
+2030,Orange (SC),T6 Public Class 4,FCEV,0.0,2.629776728032152
+2030,Orange (SC),T6 Public Class 4,NG,0.0,0.0
+2030,Orange (SC),T6 Public Class 5,BEV,959.9364801596116,0.0
+2030,Orange (SC),T6 Public Class 5,Dsl,0.0,0.0
+2030,Orange (SC),T6 Public Class 5,FCEV,0.0,5.258337363789419
+2030,Orange (SC),T6 Public Class 5,NG,0.0,0.0
+2030,Orange (SC),T6 Public Class 6,BEV,873.0753122980152,0.0
+2030,Orange (SC),T6 Public Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 Public Class 6,FCEV,0.0,4.782529501634752
+2030,Orange (SC),T6 Public Class 6,NG,0.0,0.0
+2030,Orange (SC),T6 Public Class 7,BEV,2259.126183930452,0.0
+2030,Orange (SC),T6 Public Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 Public Class 7,FCEV,0.0,12.883526291822225
+2030,Orange (SC),T6 Public Class 7,NG,0.0,0.0
+2030,Orange (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2030,Orange (SC),T6 Utility Class 5,NG,0.0,0.0
+2030,Orange (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2030,Orange (SC),T6 Utility Class 6,NG,0.0,0.0
+2030,Orange (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2030,Orange (SC),T6 Utility Class 7,NG,0.0,0.0
+2030,Orange (SC),T6TS,BEV,31539.46978439124,0.0
+2030,Orange (SC),T6TS,FCEV,0.0,199.64419674830873
+2030,Orange (SC),T6TS,Gas,0.0,0.0
+2030,Orange (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 POLA Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 Public Class 8,BEV,12660.989478119334,0.0
+2030,Orange (SC),T7 Public Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 Public Class 8,FCEV,0.0,72.74702974470729
+2030,Orange (SC),T7 Public Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 Single Other Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 SWCV Class 8,BEV,466.1032611770881,0.0
+2030,Orange (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 SWCV Class 8,FCEV,0.0,3.09194033116821
+2030,Orange (SC),T7 SWCV Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 Tractor Class 8,BEV,7882.8631538666805,0.0
+2030,Orange (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7 Tractor Class 8,FCEV,0.0,75.50008572305606
+2030,Orange (SC),T7 Tractor Class 8,NG,0.0,0.0
+2030,Orange (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2030,Orange (SC),T7IS,BEV,20.341455814676664,0.0
+2030,Orange (SC),T7IS,FCEV,0.0,0.12696168366075805
+2030,Orange (SC),T7IS,Gas,0.0,0.0
+2030,Orange (SC),UBUS,BEV,33257.17815114547,0.0
+2030,Orange (SC),UBUS,FCEV,0.0,64.15272555950402
+2030,Orange (SC),UBUS,Gas,0.0,0.0
+2030,Orange (SC),UBUS,NG,0.0,0.0
+2035,Los Angeles (SC),LDA,BEV,5911181.9528227355,0.0
+2035,Los Angeles (SC),LDA,Dsl,0.0,0.0
+2035,Los Angeles (SC),LDA,FCEV,0.0,1557.740581312591
+2035,Los Angeles (SC),LDA,Gas,0.0,0.0
+2035,Los Angeles (SC),LDA,Phe,3459784.386624447,0.0
+2035,Los Angeles (SC),LDT1,BEV,632205.184840727,0.0
+2035,Los Angeles (SC),LDT1,Dsl,0.0,0.0
+2035,Los Angeles (SC),LDT1,FCEV,0.0,257.6877431241936
+2035,Los Angeles (SC),LDT1,Gas,0.0,0.0
+2035,Los Angeles (SC),LDT1,Phe,310110.50519094226,0.0
+2035,Los Angeles (SC),LDT2,BEV,828100.7720789725,0.0
+2035,Los Angeles (SC),LDT2,Dsl,0.0,0.0
+2035,Los Angeles (SC),LDT2,FCEV,0.0,1096.3339939847247
+2035,Los Angeles (SC),LDT2,Gas,0.0,0.0
+2035,Los Angeles (SC),LDT2,Phe,3154766.6969826347,0.0
+2035,Los Angeles (SC),LHD1 Other,Dsl,0.0,0.0
+2035,Los Angeles (SC),LHD1 Other,Gas,0.0,0.0
+2035,Los Angeles (SC),LHD1 Public,BEV,142466.63892693698,0.0
+2035,Los Angeles (SC),LHD1 Public,Dsl,0.0,0.0
+2035,Los Angeles (SC),LHD1 Public,FCEV,0.0,977.1154678046339
+2035,Los Angeles (SC),LHD1 Public,Gas,0.0,0.0
+2035,Los Angeles (SC),LHD2 Other,Dsl,0.0,0.0
+2035,Los Angeles (SC),LHD2 Other,Gas,0.0,0.0
+2035,Los Angeles (SC),LHD2 Public,BEV,152553.22188350782,0.0
+2035,Los Angeles (SC),LHD2 Public,Dsl,0.0,0.0
+2035,Los Angeles (SC),LHD2 Public,FCEV,0.0,1053.722620075102
+2035,Los Angeles (SC),LHD2 Public,Gas,0.0,0.0
+2035,Los Angeles (SC),MCY,Gas,0.0,0.0
+2035,Los Angeles (SC),MDV,BEV,2955847.605080633,0.0
+2035,Los Angeles (SC),MDV,Dsl,0.0,0.0
+2035,Los Angeles (SC),MDV,FCEV,0.0,14283.804713972168
+2035,Los Angeles (SC),MDV,Gas,0.0,0.0
+2035,Los Angeles (SC),MDV,Phe,807716.1701556031,0.0
+2035,Los Angeles (SC),MH,Dsl,0.0,0.0
+2035,Los Angeles (SC),MH,Gas,0.0,0.0
+2035,Los Angeles (SC),Motor Coach,Dsl,0.0,0.0
+2035,Los Angeles (SC),OBUS,BEV,50817.19421117099,0.0
+2035,Los Angeles (SC),OBUS,Dsl,0.0,0.0
+2035,Los Angeles (SC),OBUS,FCEV,0.0,319.40994735228156
+2035,Los Angeles (SC),OBUS,Gas,0.0,0.0
+2035,Los Angeles (SC),OBUS,NG,0.0,0.0
+2035,Los Angeles (SC),PTO,Dsl,0.0,0.0
+2035,Los Angeles (SC),SBUS,BEV,20320.338473242384,0.0
+2035,Los Angeles (SC),SBUS,Dsl,0.0,0.0
+2035,Los Angeles (SC),SBUS,FCEV,0.0,140.1885937507305
+2035,Los Angeles (SC),SBUS,Gas,0.0,0.0
+2035,Los Angeles (SC),SBUS,NG,0.0,0.0
+2035,Los Angeles (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 5,BEV,71.72760438379485,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 6,BEV,3151.7176864263056,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 6,FCEV,0.0,12.463659753233443
+2035,Los Angeles (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 7,BEV,29238.947639141992,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Delivery Class 7,FCEV,0.0,157.57805428886343
+2035,Los Angeles (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 6,BEV,538.813818702104,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 7,BEV,5443.498161803609,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Other Class 7,FCEV,0.0,26.50426643872419
+2035,Los Angeles (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Tractor Class 7,BEV,3869.9806443699213,0.0
+2035,Los Angeles (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Instate Tractor Class 7,FCEV,0.0,74.68530352263323
+2035,Los Angeles (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2035,Los Angeles (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 4,BEV,11270.953051496152,0.0
+2035,Los Angeles (SC),T6 Public Class 4,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 4,FCEV,0.0,75.23207172140127
+2035,Los Angeles (SC),T6 Public Class 4,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 5,BEV,6953.65700905361,0.0
+2035,Los Angeles (SC),T6 Public Class 5,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 5,FCEV,0.0,46.98242117588496
+2035,Los Angeles (SC),T6 Public Class 5,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 6,BEV,3949.7053778788913,0.0
+2035,Los Angeles (SC),T6 Public Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 6,FCEV,0.0,26.423843776015538
+2035,Los Angeles (SC),T6 Public Class 6,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 7,BEV,15449.195857510405,0.0
+2035,Los Angeles (SC),T6 Public Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Public Class 7,FCEV,0.0,107.81187712411996
+2035,Los Angeles (SC),T6 Public Class 7,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Utility Class 5,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Utility Class 6,NG,0.0,0.0
+2035,Los Angeles (SC),T6 Utility Class 7,BEV,1059.4646692852557,0.0
+2035,Los Angeles (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2035,Los Angeles (SC),T6 Utility Class 7,FCEV,0.0,5.974583715162326
+2035,Los Angeles (SC),T6 Utility Class 7,NG,0.0,0.0
+2035,Los Angeles (SC),T6TS,BEV,284553.83588638937,0.0
+2035,Los Angeles (SC),T6TS,FCEV,0.0,2109.3095006225994
+2035,Los Angeles (SC),T6TS,Gas,0.0,0.0
+2035,Los Angeles (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 POAK Class 8,BEV,53003.564128961014,0.0
+2035,Los Angeles (SC),T7 POAK Class 8,FCEV,0.0,961.2999281044079
+2035,Los Angeles (SC),T7 POLA Class 8,BEV,48102.56287777613,0.0
+2035,Los Angeles (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 POLA Class 8,FCEV,0.0,1006.6366778643961
+2035,Los Angeles (SC),T7 POLA Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 Public Class 8,BEV,115463.42513885605,0.0
+2035,Los Angeles (SC),T7 Public Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 Public Class 8,FCEV,0.0,795.2449794552733
+2035,Los Angeles (SC),T7 Public Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 Single Other Class 8,BEV,4026.675150305951,0.0
+2035,Los Angeles (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 Single Other Class 8,FCEV,0.0,23.229872499156695
+2035,Los Angeles (SC),T7 Single Other Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 SWCV Class 8,BEV,3233.75445773103,0.0
+2035,Los Angeles (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 SWCV Class 8,FCEV,0.0,23.322673770194392
+2035,Los Angeles (SC),T7 SWCV Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 Tractor Class 8,BEV,14537.523930713505,0.0
+2035,Los Angeles (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7 Tractor Class 8,FCEV,0.0,285.84861259417016
+2035,Los Angeles (SC),T7 Tractor Class 8,NG,0.0,0.0
+2035,Los Angeles (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2035,Los Angeles (SC),T7IS,BEV,181.9671703429324,0.0
+2035,Los Angeles (SC),T7IS,FCEV,0.0,1.325331097354018
+2035,Los Angeles (SC),T7IS,Gas,0.0,0.0
+2035,Los Angeles (SC),UBUS,BEV,480509.1926546183,0.0
+2035,Los Angeles (SC),UBUS,FCEV,0.0,3469.922650531621
+2035,Los Angeles (SC),UBUS,Gas,0.0,0.0
+2035,Los Angeles (SC),UBUS,NG,0.0,0.0
+2035,Orange (SC),LDA,BEV,2423452.048995251,0.0
+2035,Orange (SC),LDA,Dsl,0.0,0.0
+2035,Orange (SC),LDA,FCEV,0.0,632.0323234357097
+2035,Orange (SC),LDA,Gas,0.0,0.0
+2035,Orange (SC),LDA,Phe,1396467.1427502292,0.0
+2035,Orange (SC),LDT1,BEV,257415.11440085253,0.0
+2035,Orange (SC),LDT1,Dsl,0.0,0.0
+2035,Orange (SC),LDT1,FCEV,0.0,105.19502689714092
+2035,Orange (SC),LDT1,Gas,0.0,0.0
+2035,Orange (SC),LDT1,Phe,126302.78081613452,0.0
+2035,Orange (SC),LDT2,BEV,336830.6003720728,0.0
+2035,Orange (SC),LDT2,Dsl,0.0,0.0
+2035,Orange (SC),LDT2,FCEV,0.0,446.58900140864597
+2035,Orange (SC),LDT2,Gas,0.0,0.0
+2035,Orange (SC),LDT2,Phe,1278698.4990449578,0.0
+2035,Orange (SC),LHD1 Other,Dsl,0.0,0.0
+2035,Orange (SC),LHD1 Other,Gas,0.0,0.0
+2035,Orange (SC),LHD1 Public,BEV,30907.573613022494,0.0
+2035,Orange (SC),LHD1 Public,Dsl,0.0,0.0
+2035,Orange (SC),LHD1 Public,FCEV,0.0,210.2560134544783
+2035,Orange (SC),LHD1 Public,Gas,0.0,0.0
+2035,Orange (SC),LHD2 Other,Dsl,0.0,0.0
+2035,Orange (SC),LHD2 Other,Gas,0.0,0.0
+2035,Orange (SC),LHD2 Public,BEV,22831.279556953144,0.0
+2035,Orange (SC),LHD2 Public,Dsl,0.0,0.0
+2035,Orange (SC),LHD2 Public,FCEV,0.0,156.37209597901807
+2035,Orange (SC),LHD2 Public,Gas,0.0,0.0
+2035,Orange (SC),MCY,Gas,0.0,0.0
+2035,Orange (SC),MDV,BEV,1203382.3797414773,0.0
+2035,Orange (SC),MDV,Dsl,0.0,0.0
+2035,Orange (SC),MDV,FCEV,0.0,5818.1168573175055
+2035,Orange (SC),MDV,Gas,0.0,0.0
+2035,Orange (SC),MDV,Phe,327439.52979768586,0.0
+2035,Orange (SC),MH,Dsl,0.0,0.0
+2035,Orange (SC),MH,Gas,0.0,0.0
+2035,Orange (SC),Motor Coach,Dsl,0.0,0.0
+2035,Orange (SC),OBUS,BEV,8649.853830215912,0.0
+2035,Orange (SC),OBUS,Dsl,0.0,0.0
+2035,Orange (SC),OBUS,FCEV,0.0,50.29104438484008
+2035,Orange (SC),OBUS,Gas,0.0,0.0
+2035,Orange (SC),OBUS,NG,0.0,0.0
+2035,Orange (SC),PTO,Dsl,0.0,0.0
+2035,Orange (SC),SBUS,BEV,7101.325177005031,0.0
+2035,Orange (SC),SBUS,Dsl,0.0,0.0
+2035,Orange (SC),SBUS,FCEV,0.0,47.21923568130969
+2035,Orange (SC),SBUS,Gas,0.0,0.0
+2035,Orange (SC),SBUS,NG,0.0,0.0
+2035,Orange (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2035,Orange (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2035,Orange (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 5,BEV,48.93035467803487,0.0
+2035,Orange (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 7,BEV,2991.519047791319,0.0
+2035,Orange (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Delivery Class 7,FCEV,0.0,11.425253543595506
+2035,Orange (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 7,BEV,172.44241889805568,0.0
+2035,Orange (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2035,Orange (SC),T6 Instate Tractor Class 7,BEV,2008.8838587265277,0.0
+2035,Orange (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 Instate Tractor Class 7,FCEV,0.0,40.593119853325064
+2035,Orange (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2035,Orange (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2035,Orange (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2035,Orange (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 Public Class 4,BEV,1376.56646113054,0.0
+2035,Orange (SC),T6 Public Class 4,Dsl,0.0,0.0
+2035,Orange (SC),T6 Public Class 4,FCEV,0.0,7.600454747803927
+2035,Orange (SC),T6 Public Class 4,NG,0.0,0.0
+2035,Orange (SC),T6 Public Class 5,BEV,2425.4431168153205,0.0
+2035,Orange (SC),T6 Public Class 5,Dsl,0.0,0.0
+2035,Orange (SC),T6 Public Class 5,FCEV,0.0,16.256485404360262
+2035,Orange (SC),T6 Public Class 5,NG,0.0,0.0
+2035,Orange (SC),T6 Public Class 6,BEV,1910.7240500685234,0.0
+2035,Orange (SC),T6 Public Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 Public Class 6,FCEV,0.0,12.80659085193634
+2035,Orange (SC),T6 Public Class 6,NG,0.0,0.0
+2035,Orange (SC),T6 Public Class 7,BEV,3792.6422991239087,0.0
+2035,Orange (SC),T6 Public Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 Public Class 7,FCEV,0.0,26.160645168631824
+2035,Orange (SC),T6 Public Class 7,NG,0.0,0.0
+2035,Orange (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2035,Orange (SC),T6 Utility Class 5,NG,0.0,0.0
+2035,Orange (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2035,Orange (SC),T6 Utility Class 6,NG,0.0,0.0
+2035,Orange (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2035,Orange (SC),T6 Utility Class 7,NG,0.0,0.0
+2035,Orange (SC),T6TS,BEV,88033.73784131093,0.0
+2035,Orange (SC),T6TS,FCEV,0.0,645.6161345441196
+2035,Orange (SC),T6TS,Gas,0.0,0.0
+2035,Orange (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 POLA Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 Public Class 8,BEV,21587.58710125426,0.0
+2035,Orange (SC),T7 Public Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 Public Class 8,FCEV,0.0,148.1403190350278
+2035,Orange (SC),T7 Public Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 Single Other Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 SWCV Class 8,BEV,1270.789599793041,0.0
+2035,Orange (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 SWCV Class 8,FCEV,0.0,9.207850917389626
+2035,Orange (SC),T7 SWCV Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 Tractor Class 8,BEV,8251.556139160439,0.0
+2035,Orange (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7 Tractor Class 8,FCEV,0.0,150.74327838722465
+2035,Orange (SC),T7 Tractor Class 8,NG,0.0,0.0
+2035,Orange (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2035,Orange (SC),T7IS,BEV,56.749656218629575,0.0
+2035,Orange (SC),T7IS,FCEV,0.0,0.40935629941234875
+2035,Orange (SC),T7IS,Gas,0.0,0.0
+2035,Orange (SC),UBUS,BEV,82492.71599333631,0.0
+2035,Orange (SC),UBUS,FCEV,0.0,478.9703638689916
+2035,Orange (SC),UBUS,Gas,0.0,0.0
+2035,Orange (SC),UBUS,NG,0.0,0.0
+2040,Los Angeles (SC),LDA,BEV,7837488.7931918185,0.0
+2040,Los Angeles (SC),LDA,Dsl,0.0,0.0
+2040,Los Angeles (SC),LDA,FCEV,0.0,2101.4650009193356
+2040,Los Angeles (SC),LDA,Gas,0.0,0.0
+2040,Los Angeles (SC),LDA,Phe,3816133.499115101,0.0
+2040,Los Angeles (SC),LDT1,BEV,863653.8750029209,0.0
+2040,Los Angeles (SC),LDT1,Dsl,0.0,0.0
+2040,Los Angeles (SC),LDT1,FCEV,0.0,396.8656324277304
+2040,Los Angeles (SC),LDT1,Gas,0.0,0.0
+2040,Los Angeles (SC),LDT1,Phe,357444.7631731309,0.0
+2040,Los Angeles (SC),LDT2,BEV,1360500.9176229518,0.0
+2040,Los Angeles (SC),LDT2,Dsl,0.0,0.0
+2040,Los Angeles (SC),LDT2,FCEV,0.0,1852.1588167233567
+2040,Los Angeles (SC),LDT2,Gas,0.0,0.0
+2040,Los Angeles (SC),LDT2,Phe,4036036.26806127,0.0
+2040,Los Angeles (SC),LHD1 Other,Dsl,0.0,0.0
+2040,Los Angeles (SC),LHD1 Other,Gas,0.0,0.0
+2040,Los Angeles (SC),LHD1 Public,BEV,175999.39040235896,0.0
+2040,Los Angeles (SC),LHD1 Public,Dsl,0.0,0.0
+2040,Los Angeles (SC),LHD1 Public,FCEV,0.0,1282.5183243688398
+2040,Los Angeles (SC),LHD1 Public,Gas,0.0,0.0
+2040,Los Angeles (SC),LHD2 Other,Dsl,0.0,0.0
+2040,Los Angeles (SC),LHD2 Other,Gas,0.0,0.0
+2040,Los Angeles (SC),LHD2 Public,BEV,186229.42416269175,0.0
+2040,Los Angeles (SC),LHD2 Public,Dsl,0.0,0.0
+2040,Los Angeles (SC),LHD2 Public,FCEV,0.0,1359.758253524223
+2040,Los Angeles (SC),LHD2 Public,Gas,0.0,0.0
+2040,Los Angeles (SC),MCY,Gas,0.0,0.0
+2040,Los Angeles (SC),MDV,BEV,4426646.085501971,0.0
+2040,Los Angeles (SC),MDV,Dsl,0.0,0.0
+2040,Los Angeles (SC),MDV,FCEV,0.0,24266.00290924915
+2040,Los Angeles (SC),MDV,Gas,0.0,0.0
+2040,Los Angeles (SC),MDV,Phe,951870.9971702888,0.0
+2040,Los Angeles (SC),MH,Dsl,0.0,0.0
+2040,Los Angeles (SC),MH,Gas,0.0,0.0
+2040,Los Angeles (SC),Motor Coach,Dsl,0.0,0.0
+2040,Los Angeles (SC),OBUS,BEV,64566.02421920304,0.0
+2040,Los Angeles (SC),OBUS,Dsl,0.0,0.0
+2040,Los Angeles (SC),OBUS,FCEV,0.0,453.96557369792527
+2040,Los Angeles (SC),OBUS,Gas,0.0,0.0
+2040,Los Angeles (SC),OBUS,NG,0.0,0.0
+2040,Los Angeles (SC),PTO,Dsl,0.0,0.0
+2040,Los Angeles (SC),SBUS,BEV,38430.14676023082,0.0
+2040,Los Angeles (SC),SBUS,Dsl,0.0,0.0
+2040,Los Angeles (SC),SBUS,FCEV,0.0,288.0967733605347
+2040,Los Angeles (SC),SBUS,Gas,0.0,0.0
+2040,Los Angeles (SC),SBUS,NG,0.0,0.0
+2040,Los Angeles (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 5,BEV,27.43680105031789,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 6,BEV,3178.1857631828398,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 6,FCEV,0.0,18.298696497699922
+2040,Los Angeles (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 7,BEV,36259.24661464036,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Delivery Class 7,FCEV,0.0,242.7022027893225
+2040,Los Angeles (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 6,BEV,261.89092427985855,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 7,BEV,6405.985041790786,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Other Class 7,FCEV,0.0,40.656846785713874
+2040,Los Angeles (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Tractor Class 7,BEV,4147.360550189043,0.0
+2040,Los Angeles (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Instate Tractor Class 7,FCEV,0.0,94.0151782928821
+2040,Los Angeles (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2040,Los Angeles (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 4,BEV,14819.107011596012,0.0
+2040,Los Angeles (SC),T6 Public Class 4,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 4,FCEV,0.0,108.77222398578431
+2040,Los Angeles (SC),T6 Public Class 4,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 5,BEV,9692.666063428065,0.0
+2040,Los Angeles (SC),T6 Public Class 5,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 5,FCEV,0.0,71.36659682455442
+2040,Los Angeles (SC),T6 Public Class 5,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 6,BEV,4848.898918659323,0.0
+2040,Los Angeles (SC),T6 Public Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 6,FCEV,0.0,35.58098420811276
+2040,Los Angeles (SC),T6 Public Class 6,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 7,BEV,21172.571067252575,0.0
+2040,Los Angeles (SC),T6 Public Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Public Class 7,FCEV,0.0,157.31471022878975
+2040,Los Angeles (SC),T6 Public Class 7,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Utility Class 5,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Utility Class 6,NG,0.0,0.0
+2040,Los Angeles (SC),T6 Utility Class 7,BEV,1061.340503848638,0.0
+2040,Los Angeles (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2040,Los Angeles (SC),T6 Utility Class 7,FCEV,0.0,7.75087281136874
+2040,Los Angeles (SC),T6 Utility Class 7,NG,0.0,0.0
+2040,Los Angeles (SC),T6TS,BEV,510087.32159153797,0.0
+2040,Los Angeles (SC),T6TS,FCEV,0.0,3896.7388221730052
+2040,Los Angeles (SC),T6TS,Gas,0.0,0.0
+2040,Los Angeles (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 POAK Class 8,BEV,56106.33879575802,0.0
+2040,Los Angeles (SC),T7 POAK Class 8,FCEV,0.0,1253.5776694707847
+2040,Los Angeles (SC),T7 POLA Class 8,BEV,53299.48522182599,0.0
+2040,Los Angeles (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 POLA Class 8,FCEV,0.0,1212.9797317518405
+2040,Los Angeles (SC),T7 POLA Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 Public Class 8,BEV,138115.1701728458,0.0
+2040,Los Angeles (SC),T7 Public Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 Public Class 8,FCEV,0.0,1010.7933820320668
+2040,Los Angeles (SC),T7 Public Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 Single Other Class 8,BEV,4732.526719265175,0.0
+2040,Los Angeles (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 Single Other Class 8,FCEV,0.0,33.648664489747325
+2040,Los Angeles (SC),T7 Single Other Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 SWCV Class 8,BEV,5233.307811777255,0.0
+2040,Los Angeles (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 SWCV Class 8,FCEV,0.0,39.14665261370074
+2040,Los Angeles (SC),T7 SWCV Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 Tractor Class 8,BEV,16490.595833488598,0.0
+2040,Los Angeles (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7 Tractor Class 8,FCEV,0.0,380.54787165731636
+2040,Los Angeles (SC),T7 Tractor Class 8,NG,0.0,0.0
+2040,Los Angeles (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2040,Los Angeles (SC),T7IS,BEV,328.04978990781694,0.0
+2040,Los Angeles (SC),T7IS,FCEV,0.0,2.4667254868127584
+2040,Los Angeles (SC),T7IS,Gas,0.0,0.0
+2040,Los Angeles (SC),UBUS,BEV,731055.8278248096,0.0
+2040,Los Angeles (SC),UBUS,FCEV,0.0,5720.658586599172
+2040,Los Angeles (SC),UBUS,Gas,0.0,0.0
+2040,Los Angeles (SC),UBUS,NG,0.0,0.0
+2040,Orange (SC),LDA,BEV,3223761.85865382,0.0
+2040,Orange (SC),LDA,Dsl,0.0,0.0
+2040,Orange (SC),LDA,FCEV,0.0,861.3060252389694
+2040,Orange (SC),LDA,Gas,0.0,0.0
+2040,Orange (SC),LDA,Phe,1559484.6700159474,0.0
+2040,Orange (SC),LDT1,BEV,355520.8756123102,0.0
+2040,Orange (SC),LDT1,Dsl,0.0,0.0
+2040,Orange (SC),LDT1,FCEV,0.0,163.54933012152625
+2040,Orange (SC),LDT1,Gas,0.0,0.0
+2040,Orange (SC),LDT1,Phe,147074.42581451172,0.0
+2040,Orange (SC),LDT2,BEV,558728.9554977615,0.0
+2040,Orange (SC),LDT2,Dsl,0.0,0.0
+2040,Orange (SC),LDT2,FCEV,0.0,760.8622131843616
+2040,Orange (SC),LDT2,Gas,0.0,0.0
+2040,Orange (SC),LDT2,Phe,1653828.5198564483,0.0
+2040,Orange (SC),LHD1 Other,Dsl,0.0,0.0
+2040,Orange (SC),LHD1 Other,Gas,0.0,0.0
+2040,Orange (SC),LHD1 Public,BEV,39166.04390888399,0.0
+2040,Orange (SC),LHD1 Public,Dsl,0.0,0.0
+2040,Orange (SC),LHD1 Public,FCEV,0.0,282.9540490066272
+2040,Orange (SC),LHD1 Public,Gas,0.0,0.0
+2040,Orange (SC),LHD2 Other,Dsl,0.0,0.0
+2040,Orange (SC),LHD2 Other,Gas,0.0,0.0
+2040,Orange (SC),LHD2 Public,BEV,28607.260092547116,0.0
+2040,Orange (SC),LHD2 Public,Dsl,0.0,0.0
+2040,Orange (SC),LHD2 Public,FCEV,0.0,207.052147328661
+2040,Orange (SC),LHD2 Public,Gas,0.0,0.0
+2040,Orange (SC),MCY,Gas,0.0,0.0
+2040,Orange (SC),MDV,BEV,1818311.1504481253,0.0
+2040,Orange (SC),MDV,Dsl,0.0,0.0
+2040,Orange (SC),MDV,FCEV,0.0,9968.70540877514
+2040,Orange (SC),MDV,Gas,0.0,0.0
+2040,Orange (SC),MDV,Phe,389946.5837573708,0.0
+2040,Orange (SC),MH,Dsl,0.0,0.0
+2040,Orange (SC),MH,Gas,0.0,0.0
+2040,Orange (SC),Motor Coach,Dsl,0.0,0.0
+2040,Orange (SC),OBUS,BEV,11902.829826861942,0.0
+2040,Orange (SC),OBUS,Dsl,0.0,0.0
+2040,Orange (SC),OBUS,FCEV,0.0,80.42671988692442
+2040,Orange (SC),OBUS,Gas,0.0,0.0
+2040,Orange (SC),OBUS,NG,0.0,0.0
+2040,Orange (SC),PTO,Dsl,0.0,0.0
+2040,Orange (SC),SBUS,BEV,13713.001083443616,0.0
+2040,Orange (SC),SBUS,Dsl,0.0,0.0
+2040,Orange (SC),SBUS,FCEV,0.0,101.313418839306
+2040,Orange (SC),SBUS,Gas,0.0,0.0
+2040,Orange (SC),SBUS,NG,0.0,0.0
+2040,Orange (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2040,Orange (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2040,Orange (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 5,BEV,17.791402770129523,0.0
+2040,Orange (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 7,BEV,3006.34649147006,0.0
+2040,Orange (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Delivery Class 7,FCEV,0.0,17.30254483994062
+2040,Orange (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 7,BEV,90.432763349921,0.0
+2040,Orange (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2040,Orange (SC),T6 Instate Tractor Class 7,BEV,2221.0368562205854,0.0
+2040,Orange (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 Instate Tractor Class 7,FCEV,0.0,49.97777966481287
+2040,Orange (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2040,Orange (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2040,Orange (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2040,Orange (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 Public Class 4,BEV,1685.3560755911194,0.0
+2040,Orange (SC),T6 Public Class 4,Dsl,0.0,0.0
+2040,Orange (SC),T6 Public Class 4,FCEV,0.0,11.795110137933118
+2040,Orange (SC),T6 Public Class 4,NG,0.0,0.0
+2040,Orange (SC),T6 Public Class 5,BEV,3926.5277690653525,0.0
+2040,Orange (SC),T6 Public Class 5,Dsl,0.0,0.0
+2040,Orange (SC),T6 Public Class 5,FCEV,0.0,28.64524880378081
+2040,Orange (SC),T6 Public Class 5,NG,0.0,0.0
+2040,Orange (SC),T6 Public Class 6,BEV,2680.732155042674,0.0
+2040,Orange (SC),T6 Public Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 Public Class 6,FCEV,0.0,19.556779952627622
+2040,Orange (SC),T6 Public Class 6,NG,0.0,0.0
+2040,Orange (SC),T6 Public Class 7,BEV,4653.205668988663,0.0
+2040,Orange (SC),T6 Public Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 Public Class 7,FCEV,0.0,34.23906563132224
+2040,Orange (SC),T6 Public Class 7,NG,0.0,0.0
+2040,Orange (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2040,Orange (SC),T6 Utility Class 5,NG,0.0,0.0
+2040,Orange (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2040,Orange (SC),T6 Utility Class 6,NG,0.0,0.0
+2040,Orange (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2040,Orange (SC),T6 Utility Class 7,NG,0.0,0.0
+2040,Orange (SC),T6TS,BEV,162152.1244810762,0.0
+2040,Orange (SC),T6TS,FCEV,0.0,1225.3689859477809
+2040,Orange (SC),T6TS,Gas,0.0,0.0
+2040,Orange (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 POLA Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 Public Class 8,BEV,26772.698675452983,0.0
+2040,Orange (SC),T7 Public Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 Public Class 8,FCEV,0.0,195.14062876314296
+2040,Orange (SC),T7 Public Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 Single Other Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 SWCV Class 8,BEV,1909.094975805805,0.0
+2040,Orange (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 SWCV Class 8,FCEV,0.0,14.163057393803246
+2040,Orange (SC),T7 SWCV Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 Tractor Class 8,BEV,8897.27356918665,0.0
+2040,Orange (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7 Tractor Class 8,FCEV,0.0,199.98326428570454
+2040,Orange (SC),T7 Tractor Class 8,NG,0.0,0.0
+2040,Orange (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2040,Orange (SC),T7IS,BEV,104.84755323487012,0.0
+2040,Orange (SC),T7IS,FCEV,0.0,0.7822396052328701
+2040,Orange (SC),T7IS,Gas,0.0,0.0
+2040,Orange (SC),UBUS,BEV,138432.58059839462,0.0
+2040,Orange (SC),UBUS,FCEV,0.0,1095.9980454906497
+2040,Orange (SC),UBUS,Gas,0.0,0.0
+2040,Orange (SC),UBUS,NG,0.0,0.0
+2025,Riverside (SC),LDA,BEV,382925.3445521174,0.0
+2025,Riverside (SC),LDA,Dsl,0.0,0.0
+2025,Riverside (SC),LDA,Gas,0.0,0.0
+2025,Riverside (SC),LDA,Phe,130233.78847400934,0.0
+2025,Riverside (SC),LDT1,BEV,24116.599135156168,0.0
+2025,Riverside (SC),LDT1,Dsl,0.0,0.0
+2025,Riverside (SC),LDT1,Gas,0.0,0.0
+2025,Riverside (SC),LDT1,Phe,8001.361368036536,0.0
+2025,Riverside (SC),LDT2,BEV,11483.304335227429,0.0
+2025,Riverside (SC),LDT2,Dsl,0.0,0.0
+2025,Riverside (SC),LDT2,Gas,0.0,0.0
+2025,Riverside (SC),LDT2,Phe,102688.56664519821,0.0
+2025,Riverside (SC),LHD1 Other,Dsl,0.0,0.0
+2025,Riverside (SC),LHD1 Other,Gas,0.0,0.0
+2025,Riverside (SC),LHD1 Public,BEV,1203.260200405694,0.0
+2025,Riverside (SC),LHD1 Public,Dsl,0.0,0.0
+2025,Riverside (SC),LHD1 Public,Gas,0.0,0.0
+2025,Riverside (SC),LHD2 Other,Dsl,0.0,0.0
+2025,Riverside (SC),LHD2 Other,Gas,0.0,0.0
+2025,Riverside (SC),LHD2 Public,BEV,1001.2355073523277,0.0
+2025,Riverside (SC),LHD2 Public,Dsl,0.0,0.0
+2025,Riverside (SC),LHD2 Public,Gas,0.0,0.0
+2025,Riverside (SC),MCY,Gas,0.0,0.0
+2025,Riverside (SC),MDV,BEV,50682.77032412318,0.0
+2025,Riverside (SC),MDV,Dsl,0.0,0.0
+2025,Riverside (SC),MDV,Gas,0.0,0.0
+2025,Riverside (SC),MDV,Phe,35137.07276641284,0.0
+2025,Riverside (SC),MH,Dsl,0.0,0.0
+2025,Riverside (SC),MH,Gas,0.0,0.0
+2025,Riverside (SC),Motor Coach,Dsl,0.0,0.0
+2025,Riverside (SC),OBUS,BEV,500.1040952868576,0.0
+2025,Riverside (SC),OBUS,Dsl,0.0,0.0
+2025,Riverside (SC),OBUS,Gas,0.0,0.0
+2025,Riverside (SC),OBUS,NG,0.0,0.0
+2025,Riverside (SC),PTO,Dsl,0.0,0.0
+2025,Riverside (SC),SBUS,BEV,748.2981479280846,0.0
+2025,Riverside (SC),SBUS,Dsl,0.0,0.0
+2025,Riverside (SC),SBUS,Gas,0.0,0.0
+2025,Riverside (SC),SBUS,NG,0.0,0.0
+2025,Riverside (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2025,Riverside (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2025,Riverside (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 7,BEV,300.0954836919817,0.0
+2025,Riverside (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2025,Riverside (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2025,Riverside (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2025,Riverside (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2025,Riverside (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Public Class 4,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Public Class 4,NG,0.0,0.0
+2025,Riverside (SC),T6 Public Class 5,BEV,225.92901289035655,0.0
+2025,Riverside (SC),T6 Public Class 5,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Public Class 5,NG,0.0,0.0
+2025,Riverside (SC),T6 Public Class 6,BEV,104.05414338139794,0.0
+2025,Riverside (SC),T6 Public Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Public Class 6,NG,0.0,0.0
+2025,Riverside (SC),T6 Public Class 7,BEV,284.0140755314581,0.0
+2025,Riverside (SC),T6 Public Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Public Class 7,NG,0.0,0.0
+2025,Riverside (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Utility Class 5,NG,0.0,0.0
+2025,Riverside (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Utility Class 6,NG,0.0,0.0
+2025,Riverside (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2025,Riverside (SC),T6 Utility Class 7,NG,0.0,0.0
+2025,Riverside (SC),T6TS,BEV,1128.199441934008,0.0
+2025,Riverside (SC),T6TS,Gas,0.0,0.0
+2025,Riverside (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 POLA Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 Public Class 8,BEV,2281.919724967453,0.0
+2025,Riverside (SC),T7 Public Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 Public Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 Single Other Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 SWCV Class 8,BEV,1.3037491997054242,0.0
+2025,Riverside (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 SWCV Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 Tractor Class 8,BEV,2355.7486140888664,0.0
+2025,Riverside (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7 Tractor Class 8,NG,0.0,0.0
+2025,Riverside (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2025,Riverside (SC),T7IS,BEV,0.7842183209759881,0.0
+2025,Riverside (SC),T7IS,Gas,0.0,0.0
+2025,Riverside (SC),UBUS,BEV,127.73445165608175,0.0
+2025,Riverside (SC),UBUS,NG,0.0,0.0
+2045,Los Angeles (SC),LDA,BEV,9814714.959161218,0.0
+2045,Los Angeles (SC),LDA,Dsl,0.0,0.0
+2045,Los Angeles (SC),LDA,FCEV,0.0,2623.0900438370386
+2045,Los Angeles (SC),LDA,Gas,0.0,0.0
+2045,Los Angeles (SC),LDA,Phe,3763638.924485841,0.0
+2045,Los Angeles (SC),LDT1,BEV,1076584.0206224944,0.0
+2045,Los Angeles (SC),LDT1,Dsl,0.0,0.0
+2045,Los Angeles (SC),LDT1,FCEV,0.0,517.6778422679873
+2045,Los Angeles (SC),LDT1,Gas,0.0,0.0
+2045,Los Angeles (SC),LDT1,Phe,367467.5239443691,0.0
+2045,Los Angeles (SC),LDT2,BEV,1938705.3261677716,0.0
+2045,Los Angeles (SC),LDT2,Dsl,0.0,0.0
+2045,Los Angeles (SC),LDT2,FCEV,0.0,2656.0972089617508
+2045,Los Angeles (SC),LDT2,Gas,0.0,0.0
+2045,Los Angeles (SC),LDT2,Phe,4700331.758434189,0.0
+2045,Los Angeles (SC),LHD1 Other,Dsl,0.0,0.0
+2045,Los Angeles (SC),LHD1 Other,Gas,0.0,0.0
+2045,Los Angeles (SC),LHD1 Public,BEV,193051.0931488274,0.0
+2045,Los Angeles (SC),LHD1 Public,Dsl,0.0,0.0
+2045,Los Angeles (SC),LHD1 Public,FCEV,0.0,1445.2425605862206
+2045,Los Angeles (SC),LHD1 Public,Gas,0.0,0.0
+2045,Los Angeles (SC),LHD2 Other,Dsl,0.0,0.0
+2045,Los Angeles (SC),LHD2 Other,Gas,0.0,0.0
+2045,Los Angeles (SC),LHD2 Public,BEV,204394.22042646696,0.0
+2045,Los Angeles (SC),LHD2 Public,Dsl,0.0,0.0
+2045,Los Angeles (SC),LHD2 Public,FCEV,0.0,1527.321805096603
+2045,Los Angeles (SC),LHD2 Public,Gas,0.0,0.0
+2045,Los Angeles (SC),MCY,Gas,0.0,0.0
+2045,Los Angeles (SC),MDV,BEV,5819932.635447562,0.0
+2045,Los Angeles (SC),MDV,Dsl,0.0,0.0
+2045,Los Angeles (SC),MDV,FCEV,0.0,33279.60250848092
+2045,Los Angeles (SC),MDV,Gas,0.0,0.0
+2045,Los Angeles (SC),MDV,Phe,1002876.2097854004,0.0
+2045,Los Angeles (SC),MH,Dsl,0.0,0.0
+2045,Los Angeles (SC),MH,Gas,0.0,0.0
+2045,Los Angeles (SC),Motor Coach,Dsl,0.0,0.0
+2045,Los Angeles (SC),OBUS,BEV,71450.59168652492,0.0
+2045,Los Angeles (SC),OBUS,Dsl,0.0,0.0
+2045,Los Angeles (SC),OBUS,FCEV,0.0,520.7779610580828
+2045,Los Angeles (SC),OBUS,Gas,0.0,0.0
+2045,Los Angeles (SC),OBUS,NG,0.0,0.0
+2045,Los Angeles (SC),PTO,Dsl,0.0,0.0
+2045,Los Angeles (SC),SBUS,BEV,55433.63191649118,0.0
+2045,Los Angeles (SC),SBUS,Dsl,0.0,0.0
+2045,Los Angeles (SC),SBUS,FCEV,0.0,429.18626760331034
+2045,Los Angeles (SC),SBUS,Gas,0.0,0.0
+2045,Los Angeles (SC),SBUS,NG,0.0,0.0
+2045,Los Angeles (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 5,BEV,13.300959666694242,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 6,BEV,3291.6194829846845,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 6,FCEV,0.0,23.167132413996413
+2045,Los Angeles (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 7,BEV,42074.753708211065,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Delivery Class 7,FCEV,0.0,310.39370322708226
+2045,Los Angeles (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 6,BEV,131.79109152385615,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 7,BEV,7336.629707324382,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Other Class 7,FCEV,0.0,52.32138749660712
+2045,Los Angeles (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Tractor Class 7,BEV,4637.398065705811,0.0
+2045,Los Angeles (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Instate Tractor Class 7,FCEV,0.0,108.00722118404984
+2045,Los Angeles (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2045,Los Angeles (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 4,BEV,15958.805550280782,0.0
+2045,Los Angeles (SC),T6 Public Class 4,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 4,FCEV,0.0,121.85505847498335
+2045,Los Angeles (SC),T6 Public Class 4,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 5,BEV,10603.070793145827,0.0
+2045,Los Angeles (SC),T6 Public Class 5,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 5,FCEV,0.0,81.0208732091518
+2045,Los Angeles (SC),T6 Public Class 5,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 6,BEV,5113.355901260709,0.0
+2045,Los Angeles (SC),T6 Public Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 6,FCEV,0.0,39.03757177626704
+2045,Los Angeles (SC),T6 Public Class 6,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 7,BEV,23313.122430951324,0.0
+2045,Los Angeles (SC),T6 Public Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Public Class 7,FCEV,0.0,178.22793159903588
+2045,Los Angeles (SC),T6 Public Class 7,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Utility Class 5,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Utility Class 6,NG,0.0,0.0
+2045,Los Angeles (SC),T6 Utility Class 7,BEV,1032.778111658918,0.0
+2045,Los Angeles (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2045,Los Angeles (SC),T6 Utility Class 7,FCEV,0.0,7.981572982380965
+2045,Los Angeles (SC),T6 Utility Class 7,NG,0.0,0.0
+2045,Los Angeles (SC),T6TS,BEV,656966.0610534704,0.0
+2045,Los Angeles (SC),T6TS,FCEV,0.0,5068.7758170044435
+2045,Los Angeles (SC),T6TS,Gas,0.0,0.0
+2045,Los Angeles (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 POAK Class 8,BEV,61859.051714763365,0.0
+2045,Los Angeles (SC),T7 POAK Class 8,FCEV,0.0,1411.9695256274576
+2045,Los Angeles (SC),T7 POLA Class 8,BEV,55190.948041468226,0.0
+2045,Los Angeles (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 POLA Class 8,FCEV,0.0,1261.807764099095
+2045,Los Angeles (SC),T7 POLA Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 Public Class 8,BEV,144308.8830275751,0.0
+2045,Los Angeles (SC),T7 Public Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 Public Class 8,FCEV,0.0,1086.13779069277
+2045,Los Angeles (SC),T7 Public Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 Single Other Class 8,BEV,5530.364296395533,0.0
+2045,Los Angeles (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 Single Other Class 8,FCEV,0.0,41.49278929175519
+2045,Los Angeles (SC),T7 Single Other Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 SWCV Class 8,BEV,6397.6440612171855,0.0
+2045,Los Angeles (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 SWCV Class 8,FCEV,0.0,48.483083488195774
+2045,Los Angeles (SC),T7 SWCV Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 Tractor Class 8,BEV,19302.669528460658,0.0
+2045,Los Angeles (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7 Tractor Class 8,FCEV,0.0,452.0077174721057
+2045,Los Angeles (SC),T7 Tractor Class 8,NG,0.0,0.0
+2045,Los Angeles (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2045,Los Angeles (SC),T7IS,BEV,424.0768954207949,0.0
+2045,Los Angeles (SC),T7IS,FCEV,0.0,3.2171040967803974
+2045,Los Angeles (SC),T7IS,Gas,0.0,0.0
+2045,Los Angeles (SC),UBUS,BEV,870138.3060956316,0.0
+2045,Los Angeles (SC),UBUS,FCEV,0.0,6897.348104063535
+2045,Los Angeles (SC),UBUS,Gas,0.0,0.0
+2045,Los Angeles (SC),UBUS,NG,0.0,0.0
+2045,Orange (SC),LDA,BEV,4064052.612780665,0.0
+2045,Orange (SC),LDA,Dsl,0.0,0.0
+2045,Orange (SC),LDA,FCEV,0.0,1084.812119903318
+2045,Orange (SC),LDA,Gas,0.0,0.0
+2045,Orange (SC),LDA,Phe,1551910.8479512883,0.0
+2045,Orange (SC),LDT1,BEV,447207.4992000446,0.0
+2045,Orange (SC),LDT1,Dsl,0.0,0.0
+2045,Orange (SC),LDT1,FCEV,0.0,215.1731881629938
+2045,Orange (SC),LDT1,Gas,0.0,0.0
+2045,Orange (SC),LDT1,Phe,152440.14501306092,0.0
+2045,Orange (SC),LDT2,BEV,803261.9021962709,0.0
+2045,Orange (SC),LDT2,Dsl,0.0,0.0
+2045,Orange (SC),LDT2,FCEV,0.0,1100.5016020777107
+2045,Orange (SC),LDT2,Gas,0.0,0.0
+2045,Orange (SC),LDT2,Phe,1943447.4915230132,0.0
+2045,Orange (SC),LHD1 Other,Dsl,0.0,0.0
+2045,Orange (SC),LHD1 Other,Gas,0.0,0.0
+2045,Orange (SC),LHD1 Public,BEV,44025.517349628455,0.0
+2045,Orange (SC),LHD1 Public,Dsl,0.0,0.0
+2045,Orange (SC),LHD1 Public,FCEV,0.0,326.52228418487374
+2045,Orange (SC),LHD1 Public,Gas,0.0,0.0
+2045,Orange (SC),LHD2 Other,Dsl,0.0,0.0
+2045,Orange (SC),LHD2 Other,Gas,0.0,0.0
+2045,Orange (SC),LHD2 Public,BEV,32180.574821852057,0.0
+2045,Orange (SC),LHD2 Public,Dsl,0.0,0.0
+2045,Orange (SC),LHD2 Public,FCEV,0.0,238.24535187920574
+2045,Orange (SC),LHD2 Public,Gas,0.0,0.0
+2045,Orange (SC),MCY,Gas,0.0,0.0
+2045,Orange (SC),MDV,BEV,2410650.28923055,0.0
+2045,Orange (SC),MDV,Dsl,0.0,0.0
+2045,Orange (SC),MDV,FCEV,0.0,13784.471277119399
+2045,Orange (SC),MDV,Gas,0.0,0.0
+2045,Orange (SC),MDV,Phe,414343.1065799943,0.0
+2045,Orange (SC),MH,Dsl,0.0,0.0
+2045,Orange (SC),MH,Gas,0.0,0.0
+2045,Orange (SC),Motor Coach,Dsl,0.0,0.0
+2045,Orange (SC),OBUS,BEV,14052.21924529464,0.0
+2045,Orange (SC),OBUS,Dsl,0.0,0.0
+2045,Orange (SC),OBUS,FCEV,0.0,99.45405576975858
+2045,Orange (SC),OBUS,Gas,0.0,0.0
+2045,Orange (SC),OBUS,NG,0.0,0.0
+2045,Orange (SC),PTO,Dsl,0.0,0.0
+2045,Orange (SC),SBUS,BEV,20237.696671454632,0.0
+2045,Orange (SC),SBUS,Dsl,0.0,0.0
+2045,Orange (SC),SBUS,FCEV,0.0,155.71478579333973
+2045,Orange (SC),SBUS,Gas,0.0,0.0
+2045,Orange (SC),SBUS,NG,0.0,0.0
+2045,Orange (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2045,Orange (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2045,Orange (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 5,BEV,8.87723802958718,0.0
+2045,Orange (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 7,BEV,3200.3756434801116,0.0
+2045,Orange (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Delivery Class 7,FCEV,0.0,21.706316723064734
+2045,Orange (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 7,BEV,41.12420475914612,0.0
+2045,Orange (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2045,Orange (SC),T6 Instate Tractor Class 7,BEV,2432.406622388231,0.0
+2045,Orange (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 Instate Tractor Class 7,FCEV,0.0,56.03300819943796
+2045,Orange (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2045,Orange (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2045,Orange (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2045,Orange (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 Public Class 4,BEV,1824.048836445363,0.0
+2045,Orange (SC),T6 Public Class 4,Dsl,0.0,0.0
+2045,Orange (SC),T6 Public Class 4,FCEV,0.0,13.660416314509737
+2045,Orange (SC),T6 Public Class 4,NG,0.0,0.0
+2045,Orange (SC),T6 Public Class 5,BEV,4614.876876222391,0.0
+2045,Orange (SC),T6 Public Class 5,Dsl,0.0,0.0
+2045,Orange (SC),T6 Public Class 5,FCEV,0.0,34.89010234905999
+2045,Orange (SC),T6 Public Class 5,NG,0.0,0.0
+2045,Orange (SC),T6 Public Class 6,BEV,2988.8140320474163,0.0
+2045,Orange (SC),T6 Public Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 Public Class 6,FCEV,0.0,22.596491797588694
+2045,Orange (SC),T6 Public Class 6,NG,0.0,0.0
+2045,Orange (SC),T6 Public Class 7,BEV,5012.165087784049,0.0
+2045,Orange (SC),T6 Public Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 Public Class 7,FCEV,0.0,37.91756654538774
+2045,Orange (SC),T6 Public Class 7,NG,0.0,0.0
+2045,Orange (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2045,Orange (SC),T6 Utility Class 5,NG,0.0,0.0
+2045,Orange (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2045,Orange (SC),T6 Utility Class 6,NG,0.0,0.0
+2045,Orange (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2045,Orange (SC),T6 Utility Class 7,NG,0.0,0.0
+2045,Orange (SC),T6TS,BEV,213837.56054502778,0.0
+2045,Orange (SC),T6TS,FCEV,0.0,1631.4139551840008
+2045,Orange (SC),T6TS,Gas,0.0,0.0
+2045,Orange (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 POLA Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 Public Class 8,BEV,28808.751493195705,0.0
+2045,Orange (SC),T7 Public Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 Public Class 8,FCEV,0.0,215.45061231875553
+2045,Orange (SC),T7 Public Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 Single Other Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 SWCV Class 8,BEV,2286.049879016023,0.0
+2045,Orange (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 SWCV Class 8,FCEV,0.0,17.155013111574103
+2045,Orange (SC),T7 SWCV Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 Tractor Class 8,BEV,10293.844950137209,0.0
+2045,Orange (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7 Tractor Class 8,FCEV,0.0,238.7387376661735
+2045,Orange (SC),T7 Tractor Class 8,NG,0.0,0.0
+2045,Orange (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2045,Orange (SC),T7IS,BEV,138.77552284959916,0.0
+2045,Orange (SC),T7IS,FCEV,0.0,1.0442227428776703
+2045,Orange (SC),T7IS,Gas,0.0,0.0
+2045,Orange (SC),UBUS,BEV,148819.6967650583,0.0
+2045,Orange (SC),UBUS,FCEV,0.0,1179.7457435291644
+2045,Orange (SC),UBUS,Gas,0.0,0.0
+2045,Orange (SC),UBUS,NG,0.0,0.0
+2045,Riverside (SC),LDA,BEV,1531817.3043870134,0.0
+2045,Riverside (SC),LDA,Dsl,0.0,0.0
+2045,Riverside (SC),LDA,FCEV,0.0,410.31669093314935
+2045,Riverside (SC),LDA,Gas,0.0,0.0
+2045,Riverside (SC),LDA,Phe,589667.2388881916,0.0
+2045,Riverside (SC),LDT1,BEV,148497.142463167,0.0
+2045,Riverside (SC),LDT1,FCEV,0.0,71.82381761503531
+2045,Riverside (SC),LDT1,Gas,0.0,0.0
+2045,Riverside (SC),LDT1,Phe,50225.07863423496,0.0
+2045,Riverside (SC),LDT2,BEV,285209.2987474385,0.0
+2045,Riverside (SC),LDT2,Dsl,0.0,0.0
+2045,Riverside (SC),LDT2,FCEV,0.0,391.02881803819497
+2045,Riverside (SC),LDT2,Gas,0.0,0.0
+2045,Riverside (SC),LDT2,Phe,692906.7685818777,0.0
+2045,Riverside (SC),LHD1 Other,Dsl,0.0,0.0
+2045,Riverside (SC),LHD1 Other,Gas,0.0,0.0
+2045,Riverside (SC),LHD1 Public,BEV,15023.280765022471,0.0
+2045,Riverside (SC),LHD1 Public,Dsl,0.0,0.0
+2045,Riverside (SC),LHD1 Public,FCEV,0.0,111.20686346106136
+2045,Riverside (SC),LHD1 Public,Gas,0.0,0.0
+2045,Riverside (SC),LHD2 Other,Dsl,0.0,0.0
+2045,Riverside (SC),LHD2 Other,Gas,0.0,0.0
+2045,Riverside (SC),LHD2 Public,BEV,11606.000052679885,0.0
+2045,Riverside (SC),LHD2 Public,Dsl,0.0,0.0
+2045,Riverside (SC),LHD2 Public,FCEV,0.0,85.82603640944494
+2045,Riverside (SC),LHD2 Public,Gas,0.0,0.0
+2045,Riverside (SC),MCY,Gas,0.0,0.0
+2045,Riverside (SC),MDV,BEV,846797.937348802,0.0
+2045,Riverside (SC),MDV,Dsl,0.0,0.0
+2045,Riverside (SC),MDV,FCEV,0.0,4851.30827072453
+2045,Riverside (SC),MDV,Gas,0.0,0.0
+2045,Riverside (SC),MDV,Phe,146474.12203045623,0.0
+2045,Riverside (SC),MH,Dsl,0.0,0.0
+2045,Riverside (SC),MH,Gas,0.0,0.0
+2045,Riverside (SC),Motor Coach,Dsl,0.0,0.0
+2045,Riverside (SC),OBUS,BEV,5754.454328681035,0.0
+2045,Riverside (SC),OBUS,Dsl,0.0,0.0
+2045,Riverside (SC),OBUS,FCEV,0.0,42.13453387415127
+2045,Riverside (SC),OBUS,Gas,0.0,0.0
+2045,Riverside (SC),OBUS,NG,0.0,0.0
+2045,Riverside (SC),PTO,Dsl,0.0,0.0
+2045,Riverside (SC),SBUS,BEV,6639.611316777097,0.0
+2045,Riverside (SC),SBUS,Dsl,0.0,0.0
+2045,Riverside (SC),SBUS,FCEV,0.0,49.317646254027274
+2045,Riverside (SC),SBUS,Gas,0.0,0.0
+2045,Riverside (SC),SBUS,NG,0.0,0.0
+2045,Riverside (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2045,Riverside (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2045,Riverside (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 7,BEV,29.201791501847605,0.0
+2045,Riverside (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2045,Riverside (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2045,Riverside (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2045,Riverside (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2045,Riverside (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Public Class 4,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Public Class 4,NG,0.0,0.0
+2045,Riverside (SC),T6 Public Class 5,BEV,3619.8696466929296,0.0
+2045,Riverside (SC),T6 Public Class 5,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Public Class 5,FCEV,0.0,27.247588321596922
+2045,Riverside (SC),T6 Public Class 5,NG,0.0,0.0
+2045,Riverside (SC),T6 Public Class 6,BEV,1583.6802128663503,0.0
+2045,Riverside (SC),T6 Public Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Public Class 6,FCEV,0.0,11.925094606682682
+2045,Riverside (SC),T6 Public Class 6,NG,0.0,0.0
+2045,Riverside (SC),T6 Public Class 7,BEV,3381.4295845353167,0.0
+2045,Riverside (SC),T6 Public Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Public Class 7,FCEV,0.0,25.45529342827604
+2045,Riverside (SC),T6 Public Class 7,NG,0.0,0.0
+2045,Riverside (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Utility Class 5,NG,0.0,0.0
+2045,Riverside (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Utility Class 6,NG,0.0,0.0
+2045,Riverside (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2045,Riverside (SC),T6 Utility Class 7,NG,0.0,0.0
+2045,Riverside (SC),T6TS,BEV,64025.89728791937,0.0
+2045,Riverside (SC),T6TS,FCEV,0.0,485.4904850223921
+2045,Riverside (SC),T6TS,Gas,0.0,0.0
+2045,Riverside (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 POLA Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 Public Class 8,BEV,24904.60978659983,0.0
+2045,Riverside (SC),T7 Public Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 Public Class 8,FCEV,0.0,185.4508127447121
+2045,Riverside (SC),T7 Public Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 Single Other Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 SWCV Class 8,BEV,130.75569614168342,0.0
+2045,Riverside (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 SWCV Class 8,FCEV,0.0,0.9781691781388293
+2045,Riverside (SC),T7 SWCV Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 Tractor Class 8,BEV,2.493931329513174,0.0
+2045,Riverside (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7 Tractor Class 8,NG,0.0,0.0
+2045,Riverside (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2045,Riverside (SC),T7IS,BEV,41.580603328939006,0.0
+2045,Riverside (SC),T7IS,FCEV,0.0,0.3115571214439723
+2045,Riverside (SC),T7IS,Gas,0.0,0.0
+2045,Riverside (SC),UBUS,BEV,63253.07656417278,0.0
+2045,Riverside (SC),UBUS,FCEV,0.0,496.2845340527514
+2025,San Bernardino (SC),LDA,BEV,341754.3452588778,0.0
+2025,San Bernardino (SC),LDA,Dsl,0.0,0.0
+2025,San Bernardino (SC),LDA,Gas,0.0,0.0
+2025,San Bernardino (SC),LDA,Phe,117375.92867323925,0.0
+2025,San Bernardino (SC),LDT1,BEV,20808.061763979862,0.0
+2025,San Bernardino (SC),LDT1,Dsl,0.0,0.0
+2025,San Bernardino (SC),LDT1,Gas,0.0,0.0
+2025,San Bernardino (SC),LDT1,Phe,6957.061444385901,0.0
+2025,San Bernardino (SC),LDT2,BEV,8926.317345261152,0.0
+2025,San Bernardino (SC),LDT2,Dsl,0.0,0.0
+2025,San Bernardino (SC),LDT2,Gas,0.0,0.0
+2025,San Bernardino (SC),LDT2,Phe,89992.9985565594,0.0
+2025,San Bernardino (SC),LHD1 Other,Dsl,0.0,0.0
+2025,San Bernardino (SC),LHD1 Other,Gas,0.0,0.0
+2025,San Bernardino (SC),LHD1 Public,BEV,1294.263057667813,0.0
+2025,San Bernardino (SC),LHD1 Public,Dsl,0.0,0.0
+2025,San Bernardino (SC),LHD1 Public,Gas,0.0,0.0
+2025,San Bernardino (SC),LHD2 Other,Dsl,0.0,0.0
+2025,San Bernardino (SC),LHD2 Other,Gas,0.0,0.0
+2025,San Bernardino (SC),LHD2 Public,BEV,1418.51394473129,0.0
+2025,San Bernardino (SC),LHD2 Public,Dsl,0.0,0.0
+2025,San Bernardino (SC),LHD2 Public,Gas,0.0,0.0
+2025,San Bernardino (SC),MCY,Gas,0.0,0.0
+2025,San Bernardino (SC),MDV,BEV,44366.89994301316,0.0
+2025,San Bernardino (SC),MDV,Dsl,0.0,0.0
+2025,San Bernardino (SC),MDV,Gas,0.0,0.0
+2025,San Bernardino (SC),MDV,Phe,31017.229493732295,0.0
+2025,San Bernardino (SC),MH,Dsl,0.0,0.0
+2025,San Bernardino (SC),MH,Gas,0.0,0.0
+2025,San Bernardino (SC),Motor Coach,Dsl,0.0,0.0
+2025,San Bernardino (SC),OBUS,BEV,4440.994232733627,0.0
+2025,San Bernardino (SC),OBUS,Dsl,0.0,0.0
+2025,San Bernardino (SC),OBUS,Gas,0.0,0.0
+2025,San Bernardino (SC),OBUS,NG,0.0,0.0
+2025,San Bernardino (SC),PTO,Dsl,0.0,0.0
+2025,San Bernardino (SC),SBUS,BEV,492.5284846507343,0.0
+2025,San Bernardino (SC),SBUS,Dsl,0.0,0.0
+2025,San Bernardino (SC),SBUS,Gas,0.0,0.0
+2025,San Bernardino (SC),SBUS,NG,0.0,0.0
+2025,San Bernardino (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 5,BEV,51.41921455753975,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 6,BEV,37.56273788373156,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 7,BEV,90.84555088451249,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 5,BEV,127.74696854882718,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 7,BEV,2566.2846428602043,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Tractor Class 7,BEV,594.4892370853719,0.0
+2025,San Bernardino (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Instate Tractor Class 7,FCEV,0.0,1.9545526610067103
+2025,San Bernardino (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2025,San Bernardino (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 4,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 4,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 5,BEV,168.16854622696252,0.0
+2025,San Bernardino (SC),T6 Public Class 5,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 5,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 6,BEV,178.2961964817739,0.0
+2025,San Bernardino (SC),T6 Public Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 6,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 7,BEV,319.6691482637221,0.0
+2025,San Bernardino (SC),T6 Public Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Public Class 7,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Utility Class 5,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Utility Class 6,NG,0.0,0.0
+2025,San Bernardino (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2025,San Bernardino (SC),T6 Utility Class 7,NG,0.0,0.0
+2025,San Bernardino (SC),T6TS,BEV,1420.3459637138567,0.0
+2025,San Bernardino (SC),T6TS,Gas,0.0,0.0
+2025,San Bernardino (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 POLA Class 8,BEV,178.27264017577687,0.0
+2025,San Bernardino (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 POLA Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 Public Class 8,BEV,2515.979676870316,0.0
+2025,San Bernardino (SC),T7 Public Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 Public Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 Single Other Class 8,BEV,9140.092018037307,0.0
+2025,San Bernardino (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 Single Other Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 SWCV Class 8,BEV,82.77966471063472,0.0
+2025,San Bernardino (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 SWCV Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 Tractor Class 8,BEV,390.3038615676546,0.0
+2025,San Bernardino (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7 Tractor Class 8,NG,0.0,0.0
+2025,San Bernardino (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2025,San Bernardino (SC),T7IS,BEV,0.9885203198023454,0.0
+2025,San Bernardino (SC),T7IS,Gas,0.0,0.0
+2025,San Bernardino (SC),UBUS,BEV,661.5672513334184,0.0
+2025,San Bernardino (SC),UBUS,Dsl,0.0,0.0
+2025,San Bernardino (SC),UBUS,Gas,0.0,0.0
+2025,San Bernardino (SC),UBUS,NG,0.0,0.0
+2030,Riverside (SC),LDA,BEV,555215.0585530703,0.0
+2030,Riverside (SC),LDA,Dsl,0.0,0.0
+2030,Riverside (SC),LDA,FCEV,0.0,136.22120742873227
+2030,Riverside (SC),LDA,Gas,0.0,0.0
+2030,Riverside (SC),LDA,Phe,336102.85780690075,0.0
+2030,Riverside (SC),LDT1,BEV,48917.41566752923,0.0
+2030,Riverside (SC),LDT1,Dsl,0.0,0.0
+2030,Riverside (SC),LDT1,FCEV,0.0,7.295262116933581
+2030,Riverside (SC),LDT1,Gas,0.0,0.0
+2030,Riverside (SC),LDT1,Phe,24920.658692164026,0.0
+2030,Riverside (SC),LDT2,BEV,49124.49429136032,0.0
+2030,Riverside (SC),LDT2,Dsl,0.0,0.0
+2030,Riverside (SC),LDT2,FCEV,0.0,21.2773800028581
+2030,Riverside (SC),LDT2,Gas,0.0,0.0
+2030,Riverside (SC),LDT2,Phe,251234.52771414656,0.0
+2030,Riverside (SC),LHD1 Other,Dsl,0.0,0.0
+2030,Riverside (SC),LHD1 Other,Gas,0.0,0.0
+2030,Riverside (SC),LHD1 Public,BEV,6283.674799185003,0.0
+2030,Riverside (SC),LHD1 Public,Dsl,0.0,0.0
+2030,Riverside (SC),LHD1 Public,FCEV,0.0,35.10036294012425
+2030,Riverside (SC),LHD1 Public,Gas,0.0,0.0
+2030,Riverside (SC),LHD2 Other,Dsl,0.0,0.0
+2030,Riverside (SC),LHD2 Other,Gas,0.0,0.0
+2030,Riverside (SC),LHD2 Public,BEV,5046.162950452801,0.0
+2030,Riverside (SC),LHD2 Public,Dsl,0.0,0.0
+2030,Riverside (SC),LHD2 Public,FCEV,0.0,28.570957126624652
+2030,Riverside (SC),LHD2 Public,Gas,0.0,0.0
+2030,Riverside (SC),MCY,Gas,0.0,0.0
+2030,Riverside (SC),MDV,BEV,206698.30504660722,0.0
+2030,Riverside (SC),MDV,Dsl,0.0,0.0
+2030,Riverside (SC),MDV,FCEV,0.0,238.43304048295838
+2030,Riverside (SC),MDV,Gas,0.0,0.0
+2030,Riverside (SC),MDV,Phe,70432.38430272476,0.0
+2030,Riverside (SC),MH,Dsl,0.0,0.0
+2030,Riverside (SC),MH,Gas,0.0,0.0
+2030,Riverside (SC),Motor Coach,Dsl,0.0,0.0
+2030,Riverside (SC),OBUS,BEV,1752.7320824312687,0.0
+2030,Riverside (SC),OBUS,Dsl,0.0,0.0
+2030,Riverside (SC),OBUS,FCEV,0.0,8.675113941356324
+2030,Riverside (SC),OBUS,Gas,0.0,0.0
+2030,Riverside (SC),OBUS,NG,0.0,0.0
+2030,Riverside (SC),PTO,Dsl,0.0,0.0
+2030,Riverside (SC),SBUS,BEV,1278.5877432997568,0.0
+2030,Riverside (SC),SBUS,Dsl,0.0,0.0
+2030,Riverside (SC),SBUS,FCEV,0.0,3.959887855284564
+2030,Riverside (SC),SBUS,Gas,0.0,0.0
+2030,Riverside (SC),SBUS,NG,0.0,0.0
+2030,Riverside (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2030,Riverside (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2030,Riverside (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 7,BEV,219.64213009359037,0.0
+2030,Riverside (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2030,Riverside (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2030,Riverside (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2030,Riverside (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2030,Riverside (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Public Class 4,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Public Class 4,NG,0.0,0.0
+2030,Riverside (SC),T6 Public Class 5,BEV,1451.3393387785231,0.0
+2030,Riverside (SC),T6 Public Class 5,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Public Class 5,FCEV,0.0,7.996413690267517
+2030,Riverside (SC),T6 Public Class 5,NG,0.0,0.0
+2030,Riverside (SC),T6 Public Class 6,BEV,635.1661220683551,0.0
+2030,Riverside (SC),T6 Public Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Public Class 6,FCEV,0.0,3.5350204171878246
+2030,Riverside (SC),T6 Public Class 6,NG,0.0,0.0
+2030,Riverside (SC),T6 Public Class 7,BEV,1484.9277688430984,0.0
+2030,Riverside (SC),T6 Public Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Public Class 7,FCEV,0.0,8.490214404671699
+2030,Riverside (SC),T6 Public Class 7,NG,0.0,0.0
+2030,Riverside (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Utility Class 5,NG,0.0,0.0
+2030,Riverside (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Utility Class 6,NG,0.0,0.0
+2030,Riverside (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2030,Riverside (SC),T6 Utility Class 7,NG,0.0,0.0
+2030,Riverside (SC),T6TS,BEV,9600.614480932636,0.0
+2030,Riverside (SC),T6TS,FCEV,0.0,60.45112676228965
+2030,Riverside (SC),T6TS,Gas,0.0,0.0
+2030,Riverside (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 POLA Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 Public Class 8,BEV,11309.293415634724,0.0
+2030,Riverside (SC),T7 Public Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 Public Class 8,FCEV,0.0,64.1638238343714
+2030,Riverside (SC),T7 Public Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 Single Other Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 SWCV Class 8,BEV,21.152973099222393,0.0
+2030,Riverside (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 SWCV Class 8,FCEV,0.0,0.14055691669995707
+2030,Riverside (SC),T7 SWCV Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 Tractor Class 8,BEV,1033.5072458352959,0.0
+2030,Riverside (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7 Tractor Class 8,NG,0.0,0.0
+2030,Riverside (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2030,Riverside (SC),T7IS,BEV,6.1822218649548795,0.0
+2030,Riverside (SC),T7IS,FCEV,0.0,0.038506712524642384
+2030,Riverside (SC),T7IS,Gas,0.0,0.0
+2030,Riverside (SC),UBUS,BEV,17565.731000263924,0.0
+2030,Riverside (SC),UBUS,FCEV,0.0,136.31925063612886
+2030,Riverside (SC),UBUS,NG,0.0,0.0
+2035,Riverside (SC),LDA,BEV,811192.7020805689,0.0
+2035,Riverside (SC),LDA,Dsl,0.0,0.0
+2035,Riverside (SC),LDA,FCEV,0.0,218.09254391694952
+2035,Riverside (SC),LDA,Gas,0.0,0.0
+2035,Riverside (SC),LDA,Phe,486023.3375235785,0.0
+2035,Riverside (SC),LDT1,BEV,78491.7967377888,0.0
+2035,Riverside (SC),LDT1,FCEV,0.0,32.6501473896533
+2035,Riverside (SC),LDT1,Gas,0.0,0.0
+2035,Riverside (SC),LDT1,Phe,38660.375240044224,0.0
+2035,Riverside (SC),LDT2,BEV,108200.31403213428,0.0
+2035,Riverside (SC),LDT2,Dsl,0.0,0.0
+2035,Riverside (SC),LDT2,FCEV,0.0,142.99113180530577
+2035,Riverside (SC),LDT2,Gas,0.0,0.0
+2035,Riverside (SC),LDT2,Phe,414634.87398110674,0.0
+2035,Riverside (SC),LHD1 Other,Dsl,0.0,0.0
+2035,Riverside (SC),LHD1 Other,Gas,0.0,0.0
+2035,Riverside (SC),LHD1 Public,BEV,10564.6326888942,0.0
+2035,Riverside (SC),LHD1 Public,Dsl,0.0,0.0
+2035,Riverside (SC),LHD1 Public,FCEV,0.0,71.78490388432758
+2035,Riverside (SC),LHD1 Public,Gas,0.0,0.0
+2035,Riverside (SC),LHD2 Other,Dsl,0.0,0.0
+2035,Riverside (SC),LHD2 Other,Gas,0.0,0.0
+2035,Riverside (SC),LHD2 Public,BEV,8281.3950503837,0.0
+2035,Riverside (SC),LHD2 Public,Dsl,0.0,0.0
+2035,Riverside (SC),LHD2 Public,FCEV,0.0,56.65995045269139
+2035,Riverside (SC),LHD2 Public,Gas,0.0,0.0
+2035,Riverside (SC),MCY,Gas,0.0,0.0
+2035,Riverside (SC),MDV,BEV,382247.84728186944,0.0
+2035,Riverside (SC),MDV,Dsl,0.0,0.0
+2035,Riverside (SC),MDV,FCEV,0.0,1855.2063735534584
+2035,Riverside (SC),MDV,Gas,0.0,0.0
+2035,Riverside (SC),MDV,Phe,106848.29817696058,0.0
+2035,Riverside (SC),MH,Dsl,0.0,0.0
+2035,Riverside (SC),MH,Gas,0.0,0.0
+2035,Riverside (SC),Motor Coach,Dsl,0.0,0.0
+2035,Riverside (SC),OBUS,BEV,3294.921915216955,0.0
+2035,Riverside (SC),OBUS,Dsl,0.0,0.0
+2035,Riverside (SC),OBUS,FCEV,0.0,21.86764731660262
+2035,Riverside (SC),OBUS,Gas,0.0,0.0
+2035,Riverside (SC),OBUS,NG,0.0,0.0
+2035,Riverside (SC),PTO,Dsl,0.0,0.0
+2035,Riverside (SC),SBUS,BEV,2572.6345616915382,0.0
+2035,Riverside (SC),SBUS,Dsl,0.0,0.0
+2035,Riverside (SC),SBUS,FCEV,0.0,14.837287438132583
+2035,Riverside (SC),SBUS,Gas,0.0,0.0
+2035,Riverside (SC),SBUS,NG,0.0,0.0
+2035,Riverside (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2035,Riverside (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2035,Riverside (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 7,BEV,126.01848036683377,0.0
+2035,Riverside (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2035,Riverside (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2035,Riverside (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2035,Riverside (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2035,Riverside (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Public Class 4,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Public Class 4,NG,0.0,0.0
+2035,Riverside (SC),T6 Public Class 5,BEV,2671.930730362715,0.0
+2035,Riverside (SC),T6 Public Class 5,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Public Class 5,FCEV,0.0,18.020591860124433
+2035,Riverside (SC),T6 Public Class 5,NG,0.0,0.0
+2035,Riverside (SC),T6 Public Class 6,BEV,1155.7962664559288,0.0
+2035,Riverside (SC),T6 Public Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Public Class 6,FCEV,0.0,7.812282513014665
+2035,Riverside (SC),T6 Public Class 6,NG,0.0,0.0
+2035,Riverside (SC),T6 Public Class 7,BEV,2510.7493865937513,0.0
+2035,Riverside (SC),T6 Public Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Public Class 7,FCEV,0.0,17.28807094216942
+2035,Riverside (SC),T6 Public Class 7,NG,0.0,0.0
+2035,Riverside (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Utility Class 5,NG,0.0,0.0
+2035,Riverside (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Utility Class 6,NG,0.0,0.0
+2035,Riverside (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2035,Riverside (SC),T6 Utility Class 7,NG,0.0,0.0
+2035,Riverside (SC),T6TS,BEV,26510.14806872003,0.0
+2035,Riverside (SC),T6TS,FCEV,0.0,193.3232976590332
+2035,Riverside (SC),T6TS,Gas,0.0,0.0
+2035,Riverside (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 POLA Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 Public Class 8,BEV,18748.59536001379,0.0
+2035,Riverside (SC),T7 Public Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 Public Class 8,FCEV,0.0,127.56175137517117
+2035,Riverside (SC),T7 Public Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 Single Other Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 SWCV Class 8,BEV,64.04686256844859,0.0
+2035,Riverside (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 SWCV Class 8,FCEV,0.0,0.46602871711348637
+2035,Riverside (SC),T7 SWCV Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 Tractor Class 8,BEV,182.06187429015625,0.0
+2035,Riverside (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7 Tractor Class 8,NG,0.0,0.0
+2035,Riverside (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2035,Riverside (SC),T7IS,BEV,17.073515189529083,0.0
+2035,Riverside (SC),T7IS,FCEV,0.0,0.12292265024338608
+2035,Riverside (SC),T7IS,Gas,0.0,0.0
+2035,Riverside (SC),UBUS,BEV,53975.07529122983,0.0
+2035,Riverside (SC),UBUS,FCEV,0.0,421.987481308124
+2035,Riverside (SC),UBUS,NG,0.0,0.0
+2040,Riverside (SC),LDA,BEV,1153884.6784289116,0.0
+2040,Riverside (SC),LDA,Dsl,0.0,0.0
+2040,Riverside (SC),LDA,FCEV,0.0,311.4499697208914
+2040,Riverside (SC),LDA,Gas,0.0,0.0
+2040,Riverside (SC),LDA,Phe,567092.2340426135,0.0
+2040,Riverside (SC),LDT1,BEV,113285.02240538513,0.0
+2040,Riverside (SC),LDT1,FCEV,0.0,52.63438511607768
+2040,Riverside (SC),LDT1,Gas,0.0,0.0
+2040,Riverside (SC),LDT1,Phe,46709.49089807853,0.0
+2040,Riverside (SC),LDT2,BEV,189325.61158628674,0.0
+2040,Riverside (SC),LDT2,Dsl,0.0,0.0
+2040,Riverside (SC),LDT2,FCEV,0.0,258.1642002018869
+2040,Riverside (SC),LDT2,Gas,0.0,0.0
+2040,Riverside (SC),LDT2,Phe,563447.4966890863,0.0
+2040,Riverside (SC),LHD1 Other,Dsl,0.0,0.0
+2040,Riverside (SC),LHD1 Other,Gas,0.0,0.0
+2040,Riverside (SC),LHD1 Public,BEV,13352.634807961053,0.0
+2040,Riverside (SC),LHD1 Public,Dsl,0.0,0.0
+2040,Riverside (SC),LHD1 Public,FCEV,0.0,96.30876046580373
+2040,Riverside (SC),LHD1 Public,Gas,0.0,0.0
+2040,Riverside (SC),LHD2 Other,Dsl,0.0,0.0
+2040,Riverside (SC),LHD2 Other,Gas,0.0,0.0
+2040,Riverside (SC),LHD2 Public,BEV,10332.818148517359,0.0
+2040,Riverside (SC),LHD2 Public,Dsl,0.0,0.0
+2040,Riverside (SC),LHD2 Public,FCEV,0.0,74.72188735490998
+2040,Riverside (SC),LHD2 Public,Gas,0.0,0.0
+2040,Riverside (SC),MCY,Gas,0.0,0.0
+2040,Riverside (SC),MDV,BEV,609433.2295232543,0.0
+2040,Riverside (SC),MDV,Dsl,0.0,0.0
+2040,Riverside (SC),MDV,FCEV,0.0,3350.426584912004
+2040,Riverside (SC),MDV,Gas,0.0,0.0
+2040,Riverside (SC),MDV,Phe,132308.53072529723,0.0
+2040,Riverside (SC),MH,Dsl,0.0,0.0
+2040,Riverside (SC),MH,Gas,0.0,0.0
+2040,Riverside (SC),Motor Coach,Dsl,0.0,0.0
+2040,Riverside (SC),OBUS,BEV,4828.914225631836,0.0
+2040,Riverside (SC),OBUS,Dsl,0.0,0.0
+2040,Riverside (SC),OBUS,FCEV,0.0,34.57094860514001
+2040,Riverside (SC),OBUS,Gas,0.0,0.0
+2040,Riverside (SC),OBUS,NG,0.0,0.0
+2040,Riverside (SC),PTO,Dsl,0.0,0.0
+2040,Riverside (SC),SBUS,BEV,4614.251055275432,0.0
+2040,Riverside (SC),SBUS,Dsl,0.0,0.0
+2040,Riverside (SC),SBUS,FCEV,0.0,31.87008761921546
+2040,Riverside (SC),SBUS,Gas,0.0,0.0
+2040,Riverside (SC),SBUS,NG,0.0,0.0
+2040,Riverside (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2040,Riverside (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2040,Riverside (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 7,BEV,66.36336350661337,0.0
+2040,Riverside (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2040,Riverside (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2040,Riverside (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2040,Riverside (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2040,Riverside (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Public Class 4,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Public Class 4,NG,0.0,0.0
+2040,Riverside (SC),T6 Public Class 5,BEV,3350.268653645795,0.0
+2040,Riverside (SC),T6 Public Class 5,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Public Class 5,FCEV,0.0,24.388400297799848
+2040,Riverside (SC),T6 Public Class 5,NG,0.0,0.0
+2040,Riverside (SC),T6 Public Class 6,BEV,1463.0824544042207,0.0
+2040,Riverside (SC),T6 Public Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Public Class 6,FCEV,0.0,10.664631330029163
+2040,Riverside (SC),T6 Public Class 6,NG,0.0,0.0
+2040,Riverside (SC),T6 Public Class 7,BEV,3121.1578228586754,0.0
+2040,Riverside (SC),T6 Public Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Public Class 7,FCEV,0.0,22.866829442664763
+2040,Riverside (SC),T6 Public Class 7,NG,0.0,0.0
+2040,Riverside (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Utility Class 5,NG,0.0,0.0
+2040,Riverside (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Utility Class 6,NG,0.0,0.0
+2040,Riverside (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2040,Riverside (SC),T6 Utility Class 7,NG,0.0,0.0
+2040,Riverside (SC),T6TS,BEV,48664.62180678061,0.0
+2040,Riverside (SC),T6TS,FCEV,0.0,365.5690726672771
+2040,Riverside (SC),T6TS,Gas,0.0,0.0
+2040,Riverside (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 POLA Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 Public Class 8,BEV,23124.950401013342,0.0
+2040,Riverside (SC),T7 Public Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 Public Class 8,FCEV,0.0,167.52727904044104
+2040,Riverside (SC),T7 Public Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 Single Other Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 SWCV Class 8,BEV,103.39455842327293,0.0
+2040,Riverside (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 SWCV Class 8,FCEV,0.0,0.7666338026973062
+2040,Riverside (SC),T7 SWCV Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 Tractor Class 8,BEV,20.271229605704775,0.0
+2040,Riverside (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7 Tractor Class 8,NG,0.0,0.0
+2040,Riverside (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2040,Riverside (SC),T7IS,BEV,31.489829904458656,0.0
+2040,Riverside (SC),T7IS,FCEV,0.0,0.23397898267275385
+2040,Riverside (SC),T7IS,Gas,0.0,0.0
+2040,Riverside (SC),UBUS,BEV,58859.20919851817,0.0
+2040,Riverside (SC),UBUS,FCEV,0.0,461.3096140309346
+2040,Riverside (SC),UBUS,NG,0.0,0.0
+2030,San Bernardino (SC),LDA,BEV,487103.81892456673,0.0
+2030,San Bernardino (SC),LDA,Dsl,0.0,0.0
+2030,San Bernardino (SC),LDA,FCEV,0.0,118.09196084345149
+2030,San Bernardino (SC),LDA,Gas,0.0,0.0
+2030,San Bernardino (SC),LDA,Phe,293769.49052254437,0.0
+2030,San Bernardino (SC),LDT1,BEV,42321.36893082489,0.0
+2030,San Bernardino (SC),LDT1,Dsl,0.0,0.0
+2030,San Bernardino (SC),LDT1,FCEV,0.0,6.324594996574908
+2030,San Bernardino (SC),LDT1,Gas,0.0,0.0
+2030,San Bernardino (SC),LDT1,Phe,21609.53106096377,0.0
+2030,San Bernardino (SC),LDT2,BEV,41929.87875552678,0.0
+2030,San Bernardino (SC),LDT2,Dsl,0.0,0.0
+2030,San Bernardino (SC),LDT2,FCEV,0.0,18.44632981643482
+2030,San Bernardino (SC),LDT2,Gas,0.0,0.0
+2030,San Bernardino (SC),LDT2,Phe,218301.61295388488,0.0
+2030,San Bernardino (SC),LHD1 Other,Dsl,0.0,0.0
+2030,San Bernardino (SC),LHD1 Other,Gas,0.0,0.0
+2030,San Bernardino (SC),LHD1 Public,BEV,6728.406696581362,0.0
+2030,San Bernardino (SC),LHD1 Public,Dsl,0.0,0.0
+2030,San Bernardino (SC),LHD1 Public,FCEV,0.0,37.644682570060944
+2030,San Bernardino (SC),LHD1 Public,Gas,0.0,0.0
+2030,San Bernardino (SC),LHD2 Other,Dsl,0.0,0.0
+2030,San Bernardino (SC),LHD2 Other,Gas,0.0,0.0
+2030,San Bernardino (SC),LHD2 Public,BEV,7116.597996032082,0.0
+2030,San Bernardino (SC),LHD2 Public,Dsl,0.0,0.0
+2030,San Bernardino (SC),LHD2 Public,FCEV,0.0,40.35847476635138
+2030,San Bernardino (SC),LHD2 Public,Gas,0.0,0.0
+2030,San Bernardino (SC),MCY,Gas,0.0,0.0
+2030,San Bernardino (SC),MDV,BEV,179420.67848828877,0.0
+2030,San Bernardino (SC),MDV,Dsl,0.0,0.0
+2030,San Bernardino (SC),MDV,FCEV,0.0,206.7084623808577
+2030,San Bernardino (SC),MDV,Gas,0.0,0.0
+2030,San Bernardino (SC),MDV,Phe,61395.85805214953,0.0
+2030,San Bernardino (SC),MH,Dsl,0.0,0.0
+2030,San Bernardino (SC),MH,Gas,0.0,0.0
+2030,San Bernardino (SC),Motor Coach,Dsl,0.0,0.0
+2030,San Bernardino (SC),OBUS,BEV,10276.819342923045,0.0
+2030,San Bernardino (SC),OBUS,Dsl,0.0,0.0
+2030,San Bernardino (SC),OBUS,FCEV,0.0,40.67809249343125
+2030,San Bernardino (SC),OBUS,Gas,0.0,0.0
+2030,San Bernardino (SC),OBUS,NG,0.0,0.0
+2030,San Bernardino (SC),PTO,Dsl,0.0,0.0
+2030,San Bernardino (SC),SBUS,BEV,1103.5923821028823,0.0
+2030,San Bernardino (SC),SBUS,Dsl,0.0,0.0
+2030,San Bernardino (SC),SBUS,FCEV,0.0,4.4150540447722
+2030,San Bernardino (SC),SBUS,Gas,0.0,0.0
+2030,San Bernardino (SC),SBUS,NG,0.0,0.0
+2030,San Bernardino (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 5,BEV,27.578791907744126,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 6,BEV,20.146844725162534,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 7,BEV,85.19297753268926,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 5,BEV,89.28041058882022,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 7,BEV,2004.783689155044,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Tractor Class 7,BEV,935.6180468197127,0.0
+2030,San Bernardino (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Instate Tractor Class 7,FCEV,0.0,12.822284097355057
+2030,San Bernardino (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2030,San Bernardino (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 4,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 4,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 5,BEV,1242.184535264744,0.0
+2030,San Bernardino (SC),T6 Public Class 5,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 5,FCEV,0.0,6.8098789891388725
+2030,San Bernardino (SC),T6 Public Class 5,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 6,BEV,955.8192774337601,0.0
+2030,San Bernardino (SC),T6 Public Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 6,FCEV,0.0,5.089874799063641
+2030,San Bernardino (SC),T6 Public Class 6,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 7,BEV,1679.278878174445,0.0
+2030,San Bernardino (SC),T6 Public Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Public Class 7,FCEV,0.0,9.76792170121974
+2030,San Bernardino (SC),T6 Public Class 7,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Utility Class 5,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Utility Class 6,NG,0.0,0.0
+2030,San Bernardino (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2030,San Bernardino (SC),T6 Utility Class 7,NG,0.0,0.0
+2030,San Bernardino (SC),T6TS,BEV,12027.095589059561,0.0
+2030,San Bernardino (SC),T6TS,FCEV,0.0,76.04469920460426
+2030,San Bernardino (SC),T6TS,Gas,0.0,0.0
+2030,San Bernardino (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 POLA Class 8,BEV,15.382586638653619,0.0
+2030,San Bernardino (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 POLA Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 Public Class 8,BEV,12563.515538635304,0.0
+2030,San Bernardino (SC),T7 Public Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 Public Class 8,FCEV,0.0,71.63764649274019
+2030,San Bernardino (SC),T7 Public Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 Single Other Class 8,BEV,28170.402657255767,0.0
+2030,San Bernardino (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 Single Other Class 8,FCEV,0.0,97.30946506460714
+2030,San Bernardino (SC),T7 Single Other Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 SWCV Class 8,BEV,1321.2020412075667,0.0
+2030,San Bernardino (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 SWCV Class 8,FCEV,0.0,8.92039957488857
+2030,San Bernardino (SC),T7 SWCV Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 Tractor Class 8,BEV,288.2107671761722,0.0
+2030,San Bernardino (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7 Tractor Class 8,NG,0.0,0.0
+2030,San Bernardino (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2030,San Bernardino (SC),T7IS,BEV,7.748846146842227,0.0
+2030,San Bernardino (SC),T7IS,FCEV,0.0,0.04831369121813622
+2030,San Bernardino (SC),T7IS,Gas,0.0,0.0
+2030,San Bernardino (SC),UBUS,BEV,15558.296091933404,0.0
+2030,San Bernardino (SC),UBUS,FCEV,0.0,117.16654837024079
+2030,San Bernardino (SC),UBUS,Gas,0.0,0.0
+2030,San Bernardino (SC),UBUS,NG,0.0,0.0
+2035,San Bernardino (SC),LDA,BEV,704467.8076341439,0.0
+2035,San Bernardino (SC),LDA,Dsl,0.0,0.0
+2035,San Bernardino (SC),LDA,FCEV,0.0,188.56483311949444
+2035,San Bernardino (SC),LDA,Gas,0.0,0.0
+2035,San Bernardino (SC),LDA,Phe,421320.21171298827,0.0
+2035,San Bernardino (SC),LDT1,BEV,67812.31936568432,0.0
+2035,San Bernardino (SC),LDT1,Dsl,0.0,0.0
+2035,San Bernardino (SC),LDT1,FCEV,0.0,28.238503769001376
+2035,San Bernardino (SC),LDT1,Gas,0.0,0.0
+2035,San Bernardino (SC),LDT1,Phe,33427.296199336575,0.0
+2035,San Bernardino (SC),LDT2,BEV,93204.56000239663,0.0
+2035,San Bernardino (SC),LDT2,Dsl,0.0,0.0
+2035,San Bernardino (SC),LDT2,FCEV,0.0,123.68207295391235
+2035,San Bernardino (SC),LDT2,Gas,0.0,0.0
+2035,San Bernardino (SC),LDT2,Phe,358771.07333039906,0.0
+2035,San Bernardino (SC),LHD1 Other,Dsl,0.0,0.0
+2035,San Bernardino (SC),LHD1 Other,Gas,0.0,0.0
+2035,San Bernardino (SC),LHD1 Public,BEV,11223.225029030837,0.0
+2035,San Bernardino (SC),LHD1 Public,Dsl,0.0,0.0
+2035,San Bernardino (SC),LHD1 Public,FCEV,0.0,76.36596449473004
+2035,San Bernardino (SC),LHD1 Public,Gas,0.0,0.0
+2035,San Bernardino (SC),LHD2 Other,Dsl,0.0,0.0
+2035,San Bernardino (SC),LHD2 Other,Gas,0.0,0.0
+2035,San Bernardino (SC),LHD2 Public,BEV,11585.851562404427,0.0
+2035,San Bernardino (SC),LHD2 Public,Dsl,0.0,0.0
+2035,San Bernardino (SC),LHD2 Public,FCEV,0.0,79.38088197925947
+2035,San Bernardino (SC),LHD2 Public,Gas,0.0,0.0
+2035,San Bernardino (SC),MCY,Gas,0.0,0.0
+2035,San Bernardino (SC),MDV,BEV,330669.5213110511,0.0
+2035,San Bernardino (SC),MDV,Dsl,0.0,0.0
+2035,San Bernardino (SC),MDV,FCEV,0.0,1604.7873834524012
+2035,San Bernardino (SC),MDV,Gas,0.0,0.0
+2035,San Bernardino (SC),MDV,Phe,92583.34372645417,0.0
+2035,San Bernardino (SC),MH,Dsl,0.0,0.0
+2035,San Bernardino (SC),MH,Gas,0.0,0.0
+2035,San Bernardino (SC),Motor Coach,Dsl,0.0,0.0
+2035,San Bernardino (SC),OBUS,BEV,14875.08820751944,0.0
+2035,San Bernardino (SC),OBUS,Dsl,0.0,0.0
+2035,San Bernardino (SC),OBUS,FCEV,0.0,90.03889685064091
+2035,San Bernardino (SC),OBUS,Gas,0.0,0.0
+2035,San Bernardino (SC),OBUS,NG,0.0,0.0
+2035,San Bernardino (SC),PTO,Dsl,0.0,0.0
+2035,San Bernardino (SC),SBUS,BEV,2552.7347497429373,0.0
+2035,San Bernardino (SC),SBUS,Dsl,0.0,0.0
+2035,San Bernardino (SC),SBUS,FCEV,0.0,16.404287054185772
+2035,San Bernardino (SC),SBUS,Gas,0.0,0.0
+2035,San Bernardino (SC),SBUS,NG,0.0,0.0
+2035,San Bernardino (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 5,BEV,8.99658283795708,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 6,BEV,6.572179017112328,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 7,BEV,54.473277017116786,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 5,BEV,43.37964199197788,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 7,BEV,1199.8723426937286,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Tractor Class 7,BEV,1098.3578408598169,0.0
+2035,San Bernardino (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Instate Tractor Class 7,FCEV,0.0,21.989796509219982
+2035,San Bernardino (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2035,San Bernardino (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 4,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 4,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 5,BEV,3300.533396743209,0.0
+2035,San Bernardino (SC),T6 Public Class 5,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 5,FCEV,0.0,22.117330363418752
+2035,San Bernardino (SC),T6 Public Class 5,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 6,BEV,1703.0543169689108,0.0
+2035,San Bernardino (SC),T6 Public Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 6,FCEV,0.0,11.338942139836131
+2035,San Bernardino (SC),T6 Public Class 6,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 7,BEV,2865.077959413163,0.0
+2035,San Bernardino (SC),T6 Public Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Public Class 7,FCEV,0.0,19.904592564890542
+2035,San Bernardino (SC),T6 Public Class 7,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Utility Class 5,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Utility Class 6,NG,0.0,0.0
+2035,San Bernardino (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2035,San Bernardino (SC),T6 Utility Class 7,NG,0.0,0.0
+2035,San Bernardino (SC),T6TS,BEV,32910.05083238719,0.0
+2035,San Bernardino (SC),T6TS,FCEV,0.0,240.99707935097874
+2035,San Bernardino (SC),T6TS,Gas,0.0,0.0
+2035,San Bernardino (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 POLA Class 8,BEV,0.9639252687744123,0.0
+2035,San Bernardino (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 POLA Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 Public Class 8,BEV,20915.951784596968,0.0
+2035,San Bernardino (SC),T7 Public Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 Public Class 8,FCEV,0.0,142.70696972766416
+2035,San Bernardino (SC),T7 Public Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 Single Other Class 8,BEV,41035.81983252021,0.0
+2035,San Bernardino (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 Single Other Class 8,FCEV,0.0,244.55044144271932
+2035,San Bernardino (SC),T7 Single Other Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 SWCV Class 8,BEV,3625.7404561704197,0.0
+2035,San Bernardino (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 SWCV Class 8,FCEV,0.0,26.38077489889744
+2035,San Bernardino (SC),T7 SWCV Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 Tractor Class 8,BEV,132.56082978937096,0.0
+2035,San Bernardino (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7 Tractor Class 8,FCEV,0.0,0.878557985810764
+2035,San Bernardino (SC),T7 Tractor Class 8,NG,0.0,0.0
+2035,San Bernardino (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2035,San Bernardino (SC),T7IS,BEV,21.21183046091316,0.0
+2035,San Bernardino (SC),T7IS,FCEV,0.0,0.15276781246703755
+2035,San Bernardino (SC),T7IS,Gas,0.0,0.0
+2035,San Bernardino (SC),UBUS,BEV,35709.96389297035,0.0
+2035,San Bernardino (SC),UBUS,FCEV,0.0,276.2839810307322
+2035,San Bernardino (SC),UBUS,Gas,0.0,0.0
+2035,San Bernardino (SC),UBUS,NG,0.0,0.0
+2040,San Bernardino (SC),LDA,BEV,997109.0559030721,0.0
+2040,San Bernardino (SC),LDA,Dsl,0.0,0.0
+2040,San Bernardino (SC),LDA,FCEV,0.0,268.75187693973874
+2040,San Bernardino (SC),LDA,Gas,0.0,0.0
+2040,San Bernardino (SC),LDA,Phe,489656.3241063319,0.0
+2040,San Bernardino (SC),LDT1,BEV,97714.31755758468,0.0
+2040,San Bernardino (SC),LDT1,Dsl,0.0,0.0
+2040,San Bernardino (SC),LDT1,FCEV,0.0,45.42688020972512
+2040,San Bernardino (SC),LDT1,Gas,0.0,0.0
+2040,San Bernardino (SC),LDT1,Phe,40292.9445838395,0.0
+2040,San Bernardino (SC),LDT2,BEV,163234.50536706435,0.0
+2040,San Bernardino (SC),LDT2,Dsl,0.0,0.0
+2040,San Bernardino (SC),LDT2,FCEV,0.0,222.84672333474452
+2040,San Bernardino (SC),LDT2,Gas,0.0,0.0
+2040,San Bernardino (SC),LDT2,Phe,486284.7334948454,0.0
+2040,San Bernardino (SC),LHD1 Other,Dsl,0.0,0.0
+2040,San Bernardino (SC),LHD1 Other,Gas,0.0,0.0
+2040,San Bernardino (SC),LHD1 Public,BEV,14024.301044464019,0.0
+2040,San Bernardino (SC),LHD1 Public,Dsl,0.0,0.0
+2040,San Bernardino (SC),LHD1 Public,FCEV,0.0,101.39396443986095
+2040,San Bernardino (SC),LHD1 Public,Gas,0.0,0.0
+2040,San Bernardino (SC),LHD2 Other,Dsl,0.0,0.0
+2040,San Bernardino (SC),LHD2 Other,Gas,0.0,0.0
+2040,San Bernardino (SC),LHD2 Public,BEV,14290.213000260926,0.0
+2040,San Bernardino (SC),LHD2 Public,Dsl,0.0,0.0
+2040,San Bernardino (SC),LHD2 Public,FCEV,0.0,103.5873926532627
+2040,San Bernardino (SC),LHD2 Public,Gas,0.0,0.0
+2040,San Bernardino (SC),MCY,Gas,0.0,0.0
+2040,San Bernardino (SC),MDV,BEV,526006.2460892642,0.0
+2040,San Bernardino (SC),MDV,Dsl,0.0,0.0
+2040,San Bernardino (SC),MDV,FCEV,0.0,2892.0649525585395
+2040,San Bernardino (SC),MDV,Gas,0.0,0.0
+2040,San Bernardino (SC),MDV,Phe,114251.14852874189,0.0
+2040,San Bernardino (SC),MH,Dsl,0.0,0.0
+2040,San Bernardino (SC),MH,Gas,0.0,0.0
+2040,San Bernardino (SC),Motor Coach,Dsl,0.0,0.0
+2040,San Bernardino (SC),OBUS,BEV,18470.330717436707,0.0
+2040,San Bernardino (SC),OBUS,Dsl,0.0,0.0
+2040,San Bernardino (SC),OBUS,FCEV,0.0,126.86413031179319
+2040,San Bernardino (SC),OBUS,Gas,0.0,0.0
+2040,San Bernardino (SC),OBUS,NG,0.0,0.0
+2040,San Bernardino (SC),PTO,Dsl,0.0,0.0
+2040,San Bernardino (SC),SBUS,BEV,4764.597027525163,0.0
+2040,San Bernardino (SC),SBUS,Dsl,0.0,0.0
+2040,San Bernardino (SC),SBUS,FCEV,0.0,34.67905536535068
+2040,San Bernardino (SC),SBUS,Gas,0.0,0.0
+2040,San Bernardino (SC),SBUS,NG,0.0,0.0
+2040,San Bernardino (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 5,BEV,4.283221536292601,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 6,BEV,3.128976769679602,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 7,BEV,26.187675523829917,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 5,BEV,22.572422855779543,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 7,BEV,622.1447906749447,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Tractor Class 7,BEV,1243.5137017585678,0.0
+2040,San Bernardino (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Instate Tractor Class 7,FCEV,0.0,28.003342643416833
+2040,San Bernardino (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2040,San Bernardino (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 4,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 4,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 5,BEV,5193.04174370591,0.0
+2040,San Bernardino (SC),T6 Public Class 5,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 5,FCEV,0.0,37.90823524436282
+2040,San Bernardino (SC),T6 Public Class 5,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 6,BEV,2167.575232440641,0.0
+2040,San Bernardino (SC),T6 Public Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 6,FCEV,0.0,15.793963472298172
+2040,San Bernardino (SC),T6 Public Class 6,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 7,BEV,3562.6582227210242,0.0
+2040,San Bernardino (SC),T6 Public Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Public Class 7,FCEV,0.0,26.296087124371713
+2040,San Bernardino (SC),T6 Public Class 7,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Utility Class 5,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Utility Class 6,NG,0.0,0.0
+2040,San Bernardino (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2040,San Bernardino (SC),T6 Utility Class 7,NG,0.0,0.0
+2040,San Bernardino (SC),T6TS,BEV,59641.34583486519,0.0
+2040,San Bernardino (SC),T6TS,FCEV,0.0,450.8212661681541
+2040,San Bernardino (SC),T6TS,Gas,0.0,0.0
+2040,San Bernardino (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 POLA Class 8,BEV,0.06030064376985513,0.0
+2040,San Bernardino (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 POLA Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 Public Class 8,BEV,25696.741034019764,0.0
+2040,San Bernardino (SC),T7 Public Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 Public Class 8,FCEV,0.0,186.6578315187421
+2040,San Bernardino (SC),T7 Public Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 Single Other Class 8,BEV,49939.4326424794,0.0
+2040,San Bernardino (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 Single Other Class 8,FCEV,0.0,355.0853618904697
+2040,San Bernardino (SC),T7 Single Other Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 SWCV Class 8,BEV,5575.251590423879,0.0
+2040,San Bernardino (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 SWCV Class 8,FCEV,0.0,41.381637528075075
+2040,San Bernardino (SC),T7 SWCV Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 Tractor Class 8,BEV,147.88195165558668,0.0
+2040,San Bernardino (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7 Tractor Class 8,FCEV,0.0,3.1850208051577917
+2040,San Bernardino (SC),T7 Tractor Class 8,NG,0.0,0.0
+2040,San Bernardino (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2040,San Bernardino (SC),T7IS,BEV,38.63289986633089,0.0
+2040,San Bernardino (SC),T7IS,FCEV,0.0,0.2876037402329433
+2040,San Bernardino (SC),T7IS,Gas,0.0,0.0
+2040,San Bernardino (SC),UBUS,BEV,43693.72327694801,0.0
+2040,San Bernardino (SC),UBUS,FCEV,0.0,344.552570610502
+2040,San Bernardino (SC),UBUS,Gas,0.0,0.0
+2040,San Bernardino (SC),UBUS,NG,0.0,0.0
+2045,San Bernardino (SC),LDA,BEV,1320325.8465569527,0.0
+2045,San Bernardino (SC),LDA,Dsl,0.0,0.0
+2045,San Bernardino (SC),LDA,FCEV,0.0,353.51441556095864
+2045,San Bernardino (SC),LDA,Gas,0.0,0.0
+2045,San Bernardino (SC),LDA,Phe,508111.86027200695,0.0
+2045,San Bernardino (SC),LDT1,BEV,127906.37721697004,0.0
+2045,San Bernardino (SC),LDT1,Dsl,0.0,0.0
+2045,San Bernardino (SC),LDT1,FCEV,0.0,61.88069735415476
+2045,San Bernardino (SC),LDT1,Gas,0.0,0.0
+2045,San Bernardino (SC),LDT1,Phe,43256.778584074826,0.0
+2045,San Bernardino (SC),LDT2,BEV,245665.89853213867,0.0
+2045,San Bernardino (SC),LDT2,Dsl,0.0,0.0
+2045,San Bernardino (SC),LDT2,FCEV,0.0,336.9362963445957
+2045,San Bernardino (SC),LDT2,Gas,0.0,0.0
+2045,San Bernardino (SC),LDT2,Phe,596995.4830418946,0.0
+2045,San Bernardino (SC),LHD1 Other,Dsl,0.0,0.0
+2045,San Bernardino (SC),LHD1 Other,Gas,0.0,0.0
+2045,San Bernardino (SC),LHD1 Public,BEV,15638.986608342042,0.0
+2045,San Bernardino (SC),LHD1 Public,Dsl,0.0,0.0
+2045,San Bernardino (SC),LHD1 Public,FCEV,0.0,116.05407381092691
+2045,San Bernardino (SC),LHD1 Public,Gas,0.0,0.0
+2045,San Bernardino (SC),LHD2 Other,Dsl,0.0,0.0
+2045,San Bernardino (SC),LHD2 Other,Gas,0.0,0.0
+2045,San Bernardino (SC),LHD2 Public,BEV,15908.221729393637,0.0
+2045,San Bernardino (SC),LHD2 Public,Dsl,0.0,0.0
+2045,San Bernardino (SC),LHD2 Public,FCEV,0.0,117.93172633037835
+2045,San Bernardino (SC),LHD2 Public,Gas,0.0,0.0
+2045,San Bernardino (SC),MCY,Gas,0.0,0.0
+2045,San Bernardino (SC),MDV,BEV,729606.3410051469,0.0
+2045,San Bernardino (SC),MDV,Dsl,0.0,0.0
+2045,San Bernardino (SC),MDV,FCEV,0.0,4180.11763504941
+2045,San Bernardino (SC),MDV,Gas,0.0,0.0
+2045,San Bernardino (SC),MDV,Phe,126223.87358719032,0.0
+2045,San Bernardino (SC),MH,Dsl,0.0,0.0
+2045,San Bernardino (SC),MH,Gas,0.0,0.0
+2045,San Bernardino (SC),Motor Coach,Dsl,0.0,0.0
+2045,San Bernardino (SC),OBUS,BEV,21023.070618695838,0.0
+2045,San Bernardino (SC),OBUS,Dsl,0.0,0.0
+2045,San Bernardino (SC),OBUS,FCEV,0.0,150.090170247508
+2045,San Bernardino (SC),OBUS,Gas,0.0,0.0
+2045,San Bernardino (SC),OBUS,NG,0.0,0.0
+2045,San Bernardino (SC),PTO,Dsl,0.0,0.0
+2045,San Bernardino (SC),SBUS,BEV,6865.237205169576,0.0
+2045,San Bernardino (SC),SBUS,Dsl,0.0,0.0
+2045,San Bernardino (SC),SBUS,FCEV,0.0,52.47110367786005
+2045,San Bernardino (SC),SBUS,Gas,0.0,0.0
+2045,San Bernardino (SC),SBUS,NG,0.0,0.0
+2045,San Bernardino (SC),T6 CAIRP Class 4,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 CAIRP Class 5,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 CAIRP Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 CAIRP Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 CAIRP Class 7,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 4,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 4,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 5,BEV,2.3553425370163077,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 5,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 5,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 6,BEV,1.720623605507289,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 6,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 7,BEV,8.42406056868783,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Delivery Class 7,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 4,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 4,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 5,BEV,5.561661931690171,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 5,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 5,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 6,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 7,BEV,297.0605943138449,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Other Class 7,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Tractor Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Tractor Class 6,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Tractor Class 7,BEV,1414.5901963601368,0.0
+2045,San Bernardino (SC),T6 Instate Tractor Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Instate Tractor Class 7,FCEV,0.0,32.57963972746606
+2045,San Bernardino (SC),T6 Instate Tractor Class 7,NG,0.0,0.0
+2045,San Bernardino (SC),T6 OOS Class 4,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 OOS Class 5,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 OOS Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 OOS Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 4,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 4,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 5,BEV,5983.822370083022,0.0
+2045,San Bernardino (SC),T6 Public Class 5,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 5,FCEV,0.0,45.257565468660594
+2045,San Bernardino (SC),T6 Public Class 5,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 6,BEV,2338.1708658208677,0.0
+2045,San Bernardino (SC),T6 Public Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 6,FCEV,0.0,17.676185171935696
+2045,San Bernardino (SC),T6 Public Class 6,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 7,BEV,3840.40631183762,0.0
+2045,San Bernardino (SC),T6 Public Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Public Class 7,FCEV,0.0,29.084261130318055
+2045,San Bernardino (SC),T6 Public Class 7,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Utility Class 5,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Utility Class 5,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Utility Class 6,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Utility Class 6,NG,0.0,0.0
+2045,San Bernardino (SC),T6 Utility Class 7,Dsl,0.0,0.0
+2045,San Bernardino (SC),T6 Utility Class 7,NG,0.0,0.0
+2045,San Bernardino (SC),T6TS,BEV,77789.46025815478,0.0
+2045,San Bernardino (SC),T6TS,FCEV,0.0,593.5888182969318
+2045,San Bernardino (SC),T6TS,Gas,0.0,0.0
+2045,San Bernardino (SC),T7 CAIRP Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 CAIRP Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 NNOOS Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 NOOS Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 POLA Class 8,BEV,0.0037746946549256587,0.0
+2045,San Bernardino (SC),T7 POLA Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 POLA Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 Public Class 8,BEV,27490.160674487193,0.0
+2045,San Bernardino (SC),T7 Public Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 Public Class 8,FCEV,0.0,205.18467147948783
+2045,San Bernardino (SC),T7 Public Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 Single Concrete/Transit Mix Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 Single Dump Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 Single Dump Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 Single Other Class 8,BEV,59067.6965648654,0.0
+2045,San Bernardino (SC),T7 Single Other Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 Single Other Class 8,FCEV,0.0,439.38864333946697
+2045,San Bernardino (SC),T7 Single Other Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 SWCV Class 8,BEV,6651.552000656593,0.0
+2045,San Bernardino (SC),T7 SWCV Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 SWCV Class 8,FCEV,0.0,49.82392587886023
+2045,San Bernardino (SC),T7 SWCV Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 Tractor Class 8,BEV,150.21489745503612,0.0
+2045,San Bernardino (SC),T7 Tractor Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7 Tractor Class 8,FCEV,0.0,3.4679446090299946
+2045,San Bernardino (SC),T7 Tractor Class 8,NG,0.0,0.0
+2045,San Bernardino (SC),T7 Utility Class 8,Dsl,0.0,0.0
+2045,San Bernardino (SC),T7IS,BEV,50.57338552870413,0.0
+2045,San Bernardino (SC),T7IS,FCEV,0.0,0.3796925480095359
+2045,San Bernardino (SC),T7IS,Gas,0.0,0.0
+2045,San Bernardino (SC),UBUS,BEV,51547.67769755581,0.0
+2045,San Bernardino (SC),UBUS,FCEV,0.0,407.0201144550263
