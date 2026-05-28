@@ -1,0 +1,26 @@
+[EMFAC]
+activity_list = []
+area_agg_level = "Sub-Area"
+area_list = ["Los Angeles (SC)"]
+area_type = "Sub-Area"
+cal_year_list = [2030]
+fuel_agg_level = "By Fuel"
+model_year_agg_level = "Aggregated"
+model_year_list = "All"
+option_list = ["Output by Process"]
+pollutant_list = "All"
+report_types = ["CSV"]
+run_mode = "Emission Rates"
+run_mpo = false
+run_type = "PL"
+save_output_data = false
+season_month = "Season"
+season_month_value = "Annual"
+speed_agg_level = "By Speed"
+speed_list = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70]
+split_output_file = false
+temp_rhum_list = [[65, 65]]
+time_agg_level = "Hour"
+vehclass_agg_level = "By Class"
+vehclass_list = ["LDA"]
+vehclass_type = "EMFAC202Y Vehicle Class"
